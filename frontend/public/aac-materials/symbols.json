@@ -1,0 +1,902 @@
+[
+  {
+    "label": "我",
+    "image": "/aac-materials/symbols/symbol-001.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 7
+    }
+  },
+  {
+    "label": "你",
+    "image": "/aac-materials/symbols/symbol-002.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 17
+    }
+  },
+  {
+    "label": "想要",
+    "image": "/aac-materials/symbols/symbol-003.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 8
+    }
+  },
+  {
+    "label": "不要",
+    "image": "/aac-materials/symbols/symbol-004.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 6
+    }
+  },
+  {
+    "label": "喜欢",
+    "image": "/aac-materials/symbols/symbol-005.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 11
+    }
+  },
+  {
+    "label": "不喜欢",
+    "image": "/aac-materials/symbols/symbol-006.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 8,
+      "imageIndex": 7
+    }
+  },
+  {
+    "label": "帮帮我",
+    "image": "/aac-materials/symbols/symbol-007.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 10
+    }
+  },
+  {
+    "label": "再来一次",
+    "image": "/aac-materials/symbols/symbol-008.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 4,
+      "imageIndex": 9
+    }
+  },
+  {
+    "label": "结束",
+    "image": "/aac-materials/symbols/symbol-009.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 4
+    }
+  },
+  {
+    "label": "看",
+    "image": "/aac-materials/symbols/symbol-010.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 12
+    }
+  },
+  {
+    "label": "去",
+    "image": "/aac-materials/symbols/symbol-011.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 13
+    }
+  },
+  {
+    "label": "做",
+    "image": "/aac-materials/symbols/symbol-012.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 9
+    }
+  },
+  {
+    "label": "打开",
+    "image": "/aac-materials/symbols/symbol-013.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 14
+    }
+  },
+  {
+    "label": "放进去",
+    "image": "/aac-materials/symbols/symbol-014.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 15
+    }
+  },
+  {
+    "label": "收好",
+    "image": "/aac-materials/symbols/symbol-015.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 16
+    }
+  },
+  {
+    "label": "拿",
+    "image": "/aac-materials/symbols/symbol-016.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 3
+    }
+  },
+  {
+    "label": "给",
+    "image": "/aac-materials/symbols/symbol-017.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 5
+    }
+  },
+  {
+    "label": "可以",
+    "image": "/aac-materials/symbols/symbol-018.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 2
+    }
+  },
+  {
+    "label": "好",
+    "image": "/aac-materials/symbols/symbol-019.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 6
+    }
+  },
+  {
+    "label": "不对",
+    "image": "/aac-materials/symbols/symbol-020.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 6
+    }
+  },
+  {
+    "label": "什么",
+    "image": "/aac-materials/symbols/symbol-021.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 2
+    }
+  },
+  {
+    "label": "在哪里",
+    "image": "/aac-materials/symbols/symbol-022.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 1
+    }
+  },
+  {
+    "label": "谁",
+    "image": "/aac-materials/symbols/symbol-023.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 4
+    }
+  },
+  {
+    "label": "为什么",
+    "image": "/aac-materials/symbols/symbol-024.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 2,
+      "imageIndex": 5
+    }
+  },
+  {
+    "label": "更多",
+    "image": "/aac-materials/symbols/symbol-025.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 18
+    }
+  },
+  {
+    "label": "一样",
+    "image": "/aac-materials/symbols/symbol-026.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 11
+    }
+  },
+  {
+    "label": "不一样",
+    "image": "/aac-materials/symbols/symbol-027.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 12
+    }
+  },
+  {
+    "label": "很多",
+    "image": "/aac-materials/symbols/symbol-028.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 9
+    }
+  },
+  {
+    "label": "全部",
+    "image": "/aac-materials/symbols/symbol-029.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 14
+    }
+  },
+  {
+    "label": "在里面",
+    "image": "/aac-materials/symbols/symbol-030.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 15
+    }
+  },
+  {
+    "label": "在上面",
+    "image": "/aac-materials/symbols/symbol-031.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 16
+    }
+  },
+  {
+    "label": "这里",
+    "image": "/aac-materials/symbols/symbol-032.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 3,
+      "imageIndex": 17
+    }
+  },
+  {
+    "label": "我有话说",
+    "image": "/aac-materials/symbols/symbol-033.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 4,
+      "imageIndex": 1
+    }
+  },
+  {
+    "label": "我想选",
+    "image": "/aac-materials/symbols/symbol-034.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 4,
+      "imageIndex": 11
+    }
+  },
+  {
+    "label": "我需要时间",
+    "image": "/aac-materials/symbols/symbol-035.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 4,
+      "imageIndex": 8
+    }
+  },
+  {
+    "label": "我准备好了",
+    "image": "/aac-materials/symbols/symbol-036.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 4,
+      "imageIndex": 10
+    }
+  },
+  {
+    "label": "轮到我",
+    "image": "/aac-materials/symbols/symbol-037.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 4,
+      "imageIndex": 18
+    }
+  },
+  {
+    "label": "我也一样",
+    "image": "/aac-materials/symbols/symbol-038.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 4,
+      "imageIndex": 12
+    }
+  },
+  {
+    "label": "想休息",
+    "image": "/aac-materials/symbols/symbol-039.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 4,
+      "imageIndex": 13
+    }
+  },
+  {
+    "label": "想动一动",
+    "image": "/aac-materials/symbols/symbol-040.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 4,
+      "imageIndex": 16
+    }
+  },
+  {
+    "label": "想安静一下",
+    "image": "/aac-materials/symbols/symbol-041.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 4,
+      "imageIndex": 17
+    }
+  },
+  {
+    "label": "上厕所",
+    "image": "/aac-materials/symbols/symbol-042.png",
+    "origin": {
+      "file": "communication-cards.pdf",
+      "page": 2,
+      "imageIndex": 7
+    }
+  },
+  {
+    "label": "肚子饿",
+    "image": "/aac-materials/symbols/symbol-043.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 1
+    }
+  },
+  {
+    "label": "口渴",
+    "image": "/aac-materials/symbols/symbol-044.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 8
+    }
+  },
+  {
+    "label": "冷",
+    "image": "/aac-materials/symbols/symbol-045.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 2
+    }
+  },
+  {
+    "label": "热",
+    "image": "/aac-materials/symbols/symbol-046.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 9
+    }
+  },
+  {
+    "label": "开心",
+    "image": "/aac-materials/symbols/symbol-047.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 19
+    }
+  },
+  {
+    "label": "难过",
+    "image": "/aac-materials/symbols/symbol-048.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 4
+    }
+  },
+  {
+    "label": "害怕",
+    "image": "/aac-materials/symbols/symbol-049.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 3
+    }
+  },
+  {
+    "label": "担心",
+    "image": "/aac-materials/symbols/symbol-050.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 11
+    }
+  },
+  {
+    "label": "累了",
+    "image": "/aac-materials/symbols/symbol-051.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 15
+    }
+  },
+  {
+    "label": "生气",
+    "image": "/aac-materials/symbols/symbol-052.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 14
+    }
+  },
+  {
+    "label": "不舒服",
+    "image": "/aac-materials/symbols/symbol-053.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 16
+    }
+  },
+  {
+    "label": "感到困惑",
+    "image": "/aac-materials/symbols/symbol-054.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 7
+    }
+  },
+  {
+    "label": "有点紧张",
+    "image": "/aac-materials/symbols/symbol-055.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 13
+    }
+  },
+  {
+    "label": "我很好奇",
+    "image": "/aac-materials/symbols/symbol-056.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 6,
+      "imageIndex": 18
+    }
+  },
+  {
+    "label": "太吵了",
+    "image": "/aac-materials/symbols/symbol-057.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 7,
+      "imageIndex": 3
+    }
+  },
+  {
+    "label": "疼",
+    "image": "/aac-materials/symbols/symbol-058.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 7,
+      "imageIndex": 2
+    }
+  },
+  {
+    "label": "听不懂",
+    "image": "/aac-materials/symbols/symbol-059.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 7,
+      "imageIndex": 14
+    }
+  },
+  {
+    "label": "我不知道",
+    "image": "/aac-materials/symbols/symbol-060.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 7,
+      "imageIndex": 16
+    }
+  },
+  {
+    "label": "我迷路了",
+    "image": "/aac-materials/symbols/symbol-061.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 7,
+      "imageIndex": 12
+    }
+  },
+  {
+    "label": "受伤了",
+    "image": "/aac-materials/symbols/symbol-062.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 7,
+      "imageIndex": 19
+    }
+  },
+  {
+    "label": "不想做",
+    "image": "/aac-materials/symbols/symbol-063.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 7,
+      "imageIndex": 18
+    }
+  },
+  {
+    "label": "没睡好",
+    "image": "/aac-materials/symbols/symbol-064.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 7,
+      "imageIndex": 1
+    }
+  },
+  {
+    "label": "你好",
+    "image": "/aac-materials/symbols/symbol-065.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 9,
+      "imageIndex": 1
+    }
+  },
+  {
+    "label": "再见",
+    "image": "/aac-materials/symbols/symbol-066.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 9,
+      "imageIndex": 2
+    }
+  },
+  {
+    "label": "早上好",
+    "image": "/aac-materials/symbols/symbol-067.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 9,
+      "imageIndex": 3
+    }
+  },
+  {
+    "label": "下午好",
+    "image": "/aac-materials/symbols/symbol-068.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 9,
+      "imageIndex": 4
+    }
+  },
+  {
+    "label": "晚安",
+    "image": "/aac-materials/symbols/symbol-069.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 9,
+      "imageIndex": 5
+    }
+  },
+  {
+    "label": "谢谢",
+    "image": "/aac-materials/symbols/symbol-070.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 9,
+      "imageIndex": 14
+    }
+  },
+  {
+    "label": "请",
+    "image": "/aac-materials/symbols/symbol-071.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 9,
+      "imageIndex": 15
+    }
+  },
+  {
+    "label": "对不起",
+    "image": "/aac-materials/symbols/symbol-072.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 9,
+      "imageIndex": 13
+    }
+  },
+  {
+    "label": "同意",
+    "image": "/aac-materials/symbols/symbol-073.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 8,
+      "imageIndex": 17
+    }
+  },
+  {
+    "label": "不同意",
+    "image": "/aac-materials/symbols/symbol-074.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 8,
+      "imageIndex": 18
+    }
+  },
+  {
+    "label": "很有趣",
+    "image": "/aac-materials/symbols/symbol-075.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 8,
+      "imageIndex": 15
+    }
+  },
+  {
+    "label": "不好玩",
+    "image": "/aac-materials/symbols/symbol-076.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 8,
+      "imageIndex": 12
+    }
+  },
+  {
+    "label": "太难了",
+    "image": "/aac-materials/symbols/symbol-077.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 7,
+      "imageIndex": 15
+    }
+  },
+  {
+    "label": "很简单",
+    "image": "/aac-materials/symbols/symbol-078.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 8,
+      "imageIndex": 4
+    }
+  },
+  {
+    "label": "喝水",
+    "image": "/aac-materials/symbols/symbol-079.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 1,
+      "imageIndex": 29
+    }
+  },
+  {
+    "label": "吃东西",
+    "image": "/aac-materials/symbols/symbol-080.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 1,
+      "imageIndex": 30
+    }
+  },
+  {
+    "label": "水",
+    "image": "/aac-materials/symbols/symbol-081.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 2,
+      "imageIndex": 19
+    }
+  },
+  {
+    "label": "买东西",
+    "image": "/aac-materials/symbols/symbol-082.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 2,
+      "imageIndex": 13
+    }
+  },
+  {
+    "label": "回家",
+    "image": "/aac-materials/symbols/symbol-083.png",
+    "origin": {
+      "file": "communication-cards.pdf",
+      "page": 2,
+      "imageIndex": 10
+    }
+  },
+  {
+    "label": "学校",
+    "image": "/aac-materials/symbols/symbol-084.png",
+    "origin": {
+      "file": "communication-cards.pdf",
+      "page": 2,
+      "imageIndex": 9
+    }
+  },
+  {
+    "label": "公园",
+    "image": "/aac-materials/symbols/symbol-085.png",
+    "origin": {
+      "file": "communication-cards.pdf",
+      "page": 2,
+      "imageIndex": 11
+    }
+  },
+  {
+    "label": "汽车",
+    "image": "/aac-materials/symbols/symbol-086.png",
+    "origin": {
+      "file": "communication-cards.pdf",
+      "page": 2,
+      "imageIndex": 12
+    }
+  },
+  {
+    "label": "出去",
+    "image": "/aac-materials/symbols/symbol-087.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 2,
+      "imageIndex": 11
+    }
+  },
+  {
+    "label": "洗澡",
+    "image": "/aac-materials/symbols/symbol-088.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 3,
+      "imageIndex": 19
+    }
+  },
+  {
+    "label": "看牙医",
+    "image": "/aac-materials/symbols/symbol-089.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 3,
+      "imageIndex": 7
+    }
+  },
+  {
+    "label": "打扫",
+    "image": "/aac-materials/symbols/symbol-090.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 3,
+      "imageIndex": 13
+    }
+  },
+  {
+    "label": "踢足球",
+    "image": "/aac-materials/symbols/symbol-091.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 3,
+      "imageIndex": 5
+    }
+  },
+  {
+    "label": "游泳",
+    "image": "/aac-materials/symbols/symbol-092.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 3,
+      "imageIndex": 12
+    }
+  },
+  {
+    "label": "吃午饭",
+    "image": "/aac-materials/symbols/symbol-093.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 3,
+      "imageIndex": 3
+    }
+  },
+  {
+    "label": "吃晚饭",
+    "image": "/aac-materials/symbols/symbol-094.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 3,
+      "imageIndex": 2
+    }
+  },
+  {
+    "label": "衣服",
+    "image": "/aac-materials/symbols/symbol-095.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 3,
+      "imageIndex": 18
+    }
+  },
+  {
+    "label": "家人",
+    "image": "/aac-materials/symbols/symbol-096.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 3,
+      "imageIndex": 17
+    }
+  },
+  {
+    "label": "朋友",
+    "image": "/aac-materials/symbols/symbol-097.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 2,
+      "imageIndex": 5
+    }
+  },
+  {
+    "label": "手机",
+    "image": "/aac-materials/symbols/symbol-098.png",
+    "origin": {
+      "file": "core-board.pdf",
+      "page": 2,
+      "imageIndex": 4
+    }
+  },
+  {
+    "label": "好吃",
+    "image": "/aac-materials/symbols/symbol-099.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 8,
+      "imageIndex": 5
+    }
+  },
+  {
+    "label": "生日快乐",
+    "image": "/aac-materials/symbols/symbol-100.png",
+    "origin": {
+      "file": "communication-book.pdf",
+      "page": 9,
+      "imageIndex": 16
+    }
+  }
+]

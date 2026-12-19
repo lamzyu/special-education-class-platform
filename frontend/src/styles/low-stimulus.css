@@ -1,0 +1,92 @@
+/* 低刺激模式：柔和的暖色底与低饱和蓝色，保留内容原色。 */
+html[data-low-stimulus] {
+  --ink: #303c40;
+  --muted: #53666a;
+  --line: #c4ccc1;
+  --green: #476b70;
+  --el-color-primary: #476b70;
+  --el-color-primary-dark-2: #38585c;
+  --el-color-primary-light-3: #718f91;
+  --el-color-primary-light-5: #9db3b1;
+  --el-color-primary-light-7: #c6d5d0;
+  --el-color-primary-light-8: #dce6df;
+  --el-color-primary-light-9: #eef3eb;
+  --el-fill-color-blank: #fffdf7;
+  --btn-primary-bg: #476b70;
+  --btn-primary-bg-hover: #38585c;
+  --btn-primary-bg-active: #304d51;
+  --btn-focus-ring: #476b70;
+  background: #efeae0;
+}
+html[data-low-stimulus] *,
+html[data-low-stimulus] *::before,
+html[data-low-stimulus] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+html[data-low-stimulus] body,
+html[data-low-stimulus] .app-shell,
+html[data-low-stimulus] .app-shell .app-header,
+html[data-low-stimulus] .home-app-shell,
+html[data-low-stimulus] .home-app-shell .app-header {
+  background: #efeae0;
+}
+html[data-low-stimulus] .app-shell .workspace .btn-primary {
+  background: #476b70;
+  border-color: #476b70;
+}
+html[data-low-stimulus] .app-shell .workspace .btn-primary:hover:not(:disabled) {
+  background: #38585c;
+  border-color: #38585c;
+}
+html[data-low-stimulus] .display-root[data-calm="1"] {
+  background: #efeae0;
+}
+html[data-low-stimulus] .display-root[data-calm="1"] .ft-card {
+  background: #fffdf7;
+}
+html[data-low-stimulus] .display-root[data-calm="1"] .ft-card.ft-then {
+  background: #e1e8dc;
+}
+
+/* 覆盖页面组件中单独指定的颜色。 */
+html[data-low-stimulus] .app-shell .workspace .home-feature,
+html[data-low-stimulus] .home-dashboard .home-primary,
+html[data-low-stimulus] .classroom-page .button.primary,
+html[data-low-stimulus] .classroom-page .timer-fill {
+  background: #476b70;
+  border-color: #476b70;
+}
+html[data-low-stimulus] .home-dashboard .home-primary:hover,
+html[data-low-stimulus] .classroom-page .button.primary:hover {
+  background: #476b70;
+  border-color: #476b70;
+}
+html[data-low-stimulus] .app-shell .header-nav a.selected,
+html[data-low-stimulus] .app-shell .header-nav a.router-link-active,
+html[data-low-stimulus] .home-dashboard .home-row-action,
+html[data-low-stimulus] .home-dashboard .home-quick nav a > svg:first-child {
+  color: #476b70;
+}
+html[data-low-stimulus] .app-shell .header-nav a.selected::after,
+html[data-low-stimulus] .app-shell .header-nav a.router-link-active::after {
+  background: #476b70;
+}
+html[data-low-stimulus] .classroom-page,
+html[data-low-stimulus] .classroom-page .header,
+html[data-low-stimulus] .classroom-page .sidebar,
+html[data-low-stimulus] .classroom-page .main,
+html[data-low-stimulus] .classroom-page .tool-tabs {
+  background: #efeae0;
+}
+html[data-low-stimulus] .classroom-page .main-inner,
+html[data-low-stimulus] .classroom-page .tools {
+  background: #f9f7f0;
+}
+html[data-low-stimulus] .classroom-page .sidebar .nav-task.active,
+html[data-low-stimulus] .classroom-page .tools .segmented-control button.active {
+  background: #d5e4da;
+  color: #38585c;
+}
+
+

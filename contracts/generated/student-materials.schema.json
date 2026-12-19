@@ -1,0 +1,542 @@
+{
+  "$defs": {
+    "ImageBlock": {
+      "properties": {
+        "alt": {
+          "title": "Alt",
+          "type": "string"
+        },
+        "asset_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Asset Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "image",
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "asset_id",
+        "alt"
+      ],
+      "title": "ImageBlock",
+      "type": "object"
+    },
+    "MaterialActivityInput": {
+      "additionalProperties": false,
+      "properties": {
+        "tasks": {
+          "items": {
+            "$ref": "#/$defs/MaterialTaskInput"
+          },
+          "title": "Tasks",
+          "type": "array"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "tasks"
+      ],
+      "title": "MaterialActivityInput",
+      "type": "object"
+    },
+    "MaterialAssetInput": {
+      "additionalProperties": false,
+      "properties": {
+        "alt": {
+          "title": "Alt",
+          "type": "string"
+        },
+        "asset_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Asset Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "asset_id",
+        "name",
+        "alt"
+      ],
+      "title": "MaterialAssetInput",
+      "type": "object"
+    },
+    "MaterialPlanInput": {
+      "additionalProperties": false,
+      "properties": {
+        "activities": {
+          "items": {
+            "$ref": "#/$defs/MaterialActivityInput"
+          },
+          "title": "Activities",
+          "type": "array"
+        },
+        "goals": {
+          "default": "",
+          "title": "Goals",
+          "type": "string"
+        },
+        "student_context": {
+          "default": "",
+          "title": "Student Context",
+          "type": "string"
+        },
+        "supports": {
+          "items": {
+            "$ref": "#/$defs/MaterialSupportInput"
+          },
+          "title": "Supports",
+          "type": "array"
+        },
+        "teaching_approach": {
+          "default": "",
+          "title": "Teaching Approach",
+          "type": "string"
+        },
+        "teaching_focus": {
+          "default": "",
+          "title": "Teaching Focus",
+          "type": "string"
+        },
+        "teaching_materials": {
+          "default": "",
+          "title": "Teaching Materials",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "activities",
+        "supports"
+      ],
+      "title": "MaterialPlanInput",
+      "type": "object"
+    },
+    "MaterialStepInput": {
+      "additionalProperties": false,
+      "properties": {
+        "completion_criterion": {
+          "title": "Completion Criterion",
+          "type": "string"
+        },
+        "expected_response": {
+          "title": "Expected Response",
+          "type": "string"
+        },
+        "instruction": {
+          "title": "Instruction",
+          "type": "string"
+        }
+      },
+      "required": [
+        "instruction",
+        "expected_response",
+        "completion_criterion"
+      ],
+      "title": "MaterialStepInput",
+      "type": "object"
+    },
+    "MaterialSupportInput": {
+      "additionalProperties": false,
+      "properties": {
+        "asset_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Asset Id"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "visual_steps",
+            "visual_schedule",
+            "position_marker",
+            "communication_board",
+            "other"
+          ],
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "description"
+      ],
+      "title": "MaterialSupportInput",
+      "type": "object"
+    },
+    "MaterialTargetInput": {
+      "additionalProperties": false,
+      "properties": {
+        "accepted_response_modes": {
+          "items": {
+            "enum": [
+              "speech",
+              "gesture",
+              "aac",
+              "action",
+              "other"
+            ],
+            "type": "string"
+          },
+          "title": "Accepted Response Modes",
+          "type": "array"
+        },
+        "adaptation_note": {
+          "title": "Adaptation Note",
+          "type": "string"
+        },
+        "completion_criterion": {
+          "title": "Completion Criterion",
+          "type": "string"
+        },
+        "routine_support_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Routine Support Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "accepted_response_modes",
+        "completion_criterion",
+        "routine_support_ids",
+        "adaptation_note"
+      ],
+      "title": "MaterialTargetInput",
+      "type": "object"
+    },
+    "MaterialTaskInput": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "materials": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Materials",
+          "type": "array"
+        },
+        "objective": {
+          "title": "Objective",
+          "type": "string"
+        },
+        "practice_format": {
+          "enum": [
+            "discrete_trial",
+            "task_analysis",
+            "naturalistic"
+          ],
+          "title": "Practice Format",
+          "type": "string"
+        },
+        "steps": {
+          "items": {
+            "$ref": "#/$defs/MaterialStepInput"
+          },
+          "title": "Steps",
+          "type": "array"
+        },
+        "student_targets": {
+          "items": {
+            "$ref": "#/$defs/MaterialTargetInput"
+          },
+          "title": "Student Targets",
+          "type": "array"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "objective",
+        "practice_format",
+        "materials",
+        "steps",
+        "student_targets"
+      ],
+      "title": "MaterialTaskInput",
+      "type": "object"
+    },
+    "StudentMaterialCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "blocks": {
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "image": "#/$defs/ImageBlock",
+                "table": "#/$defs/TableBlock",
+                "text": "#/$defs/TextBlock"
+              },
+              "propertyName": "type"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/TextBlock"
+              },
+              {
+                "$ref": "#/$defs/ImageBlock"
+              },
+              {
+                "$ref": "#/$defs/TableBlock"
+              }
+            ]
+          },
+          "minItems": 1,
+          "title": "Blocks",
+          "type": "array"
+        },
+        "scope": {
+          "default": "task",
+          "enum": [
+            "lesson",
+            "task"
+          ],
+          "title": "Scope",
+          "type": "string"
+        },
+        "section": {
+          "anyOf": [
+            {
+              "enum": [
+                "visual_schedule",
+                "steps",
+                "checklist"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Section"
+        },
+        "task_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Task Ids",
+          "type": "array"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "worksheet",
+            "activity_steps"
+          ],
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "type",
+        "blocks"
+      ],
+      "title": "StudentMaterialCandidate",
+      "type": "object"
+    },
+    "StudentMaterialsInput": {
+      "additionalProperties": false,
+      "properties": {
+        "available_assets": {
+          "items": {
+            "$ref": "#/$defs/MaterialAssetInput"
+          },
+          "title": "Available Assets",
+          "type": "array"
+        },
+        "plan": {
+          "$ref": "#/$defs/MaterialPlanInput"
+        },
+        "plan_version": {
+          "minimum": 0,
+          "title": "Plan Version",
+          "type": "integer"
+        },
+        "request_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Request Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "request_id",
+        "plan_version",
+        "plan",
+        "available_assets"
+      ],
+      "title": "StudentMaterialsInput",
+      "type": "object"
+    },
+    "StudentMaterialsOutput": {
+      "additionalProperties": false,
+      "properties": {
+        "message": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Message"
+        },
+        "plan_version": {
+          "minimum": 0,
+          "title": "Plan Version",
+          "type": "integer"
+        },
+        "protocol_version": {
+          "const": "student_materials.v1",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "request_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Request Id",
+          "type": "string"
+        },
+        "resources": {
+          "items": {
+            "$ref": "#/$defs/StudentMaterialCandidate"
+          },
+          "title": "Resources",
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "succeeded",
+            "needs_input"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "protocol_version",
+        "request_id",
+        "plan_version",
+        "status",
+        "resources"
+      ],
+      "title": "StudentMaterialsOutput",
+      "type": "object"
+    },
+    "TableBlock": {
+      "properties": {
+        "headers": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Headers",
+          "type": "array"
+        },
+        "rows": {
+          "items": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "title": "Rows",
+          "type": "array"
+        },
+        "type": {
+          "const": "table",
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "headers",
+        "rows"
+      ],
+      "title": "TableBlock",
+      "type": "object"
+    },
+    "TextBlock": {
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "type": {
+          "const": "text",
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "text"
+      ],
+      "title": "TextBlock",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "request": {
+      "$ref": "#/$defs/StudentMaterialsInput"
+    },
+    "response": {
+      "$ref": "#/$defs/StudentMaterialsOutput"
+    }
+  },
+  "required": [
+    "request",
+    "response"
+  ],
+  "title": "StudentMaterialsProtocol",
+  "type": "object"
+}

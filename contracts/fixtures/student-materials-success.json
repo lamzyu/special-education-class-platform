@@ -1,0 +1,61 @@
+{
+  "protocol_version": "student_materials.v1",
+  "request_id": "50000000-0000-4000-8000-000000000001",
+  "plan_version": 2,
+  "status": "succeeded",
+  "resources": [
+    {
+      "title": "视觉日程",
+      "type": "activity_steps",
+      "scope": "lesson",
+      "task_ids": [],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "1. 把积木放回盒子"
+        }
+      ],
+      "section": "visual_schedule"
+    },
+    {
+      "title": "步骤单",
+      "type": "activity_steps",
+      "scope": "lesson",
+      "task_ids": [],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "1. 拿起积木。"
+        },
+        {
+          "type": "text",
+          "text": "2. 放进盒子。"
+        }
+      ],
+      "section": "steps"
+    },
+    {
+      "title": "检查清单",
+      "type": "activity_steps",
+      "scope": "lesson",
+      "task_ids": [],
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "我可以选"
+          ],
+          "rows": [
+            [
+              "拿起积木"
+            ],
+            [
+              "放进盒子"
+            ]
+          ]
+        }
+      ],
+      "section": "checklist"
+    }
+  ]
+}

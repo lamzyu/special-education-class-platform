@@ -1,0 +1,8 @@
+{
+  "protocol_version": "preparation.v1",
+  "request_id": "50000000-0000-4000-8000-000000000001",
+  "domain": "life_community",
+  "stage": "chat",
+  "status": "succeeded",
+  "message": "学生目前能独立完成哪些步骤？"
+}

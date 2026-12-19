@@ -1,0 +1,118 @@
+{
+  "protocol_version": "preparation.v1",
+  "request_id": "50000000-0000-4000-8000-000000000001",
+  "domain": "life_community",
+  "stage": "generate",
+  "status": "succeeded",
+  "plan": {
+    "title": "材料归位备课（待生成）",
+    "groups": [],
+    "supports": [],
+    "activities": [
+      {
+        "id": "e12fcd72-e173-52fb-927f-09fffe3c1f08",
+        "title": "材料选择与归位",
+        "order": 1,
+        "activity_type": "routine",
+        "duration_min": 15,
+        "participant_ids": [
+          "20000000-0000-4000-8000-000000000001"
+        ],
+        "group_id": null,
+        "tasks": [
+          {
+            "id": "35ef54da-e34d-56ed-9152-dc7d6c570a21",
+            "title": "材料选择与归位（项目模拟示例）",
+            "participant_ids": [
+              "20000000-0000-4000-8000-000000000001"
+            ],
+            "objective": "围绕教师已有目标，练习材料选择与归位；请教师核对适用性",
+            "student_targets": [
+              {
+                "student_id": "20000000-0000-4000-8000-000000000001",
+                "goal_ids": [
+                  "21000000-0000-4000-8000-000000000001"
+                ],
+                "completion_criterion": "按教师所选目标观察本次物品归位反应；具体条件由教师核对",
+                "accepted_response_modes": [
+                  "action",
+                  "aac"
+                ],
+                "routine_support_ids": [],
+                "adaptation_note": ""
+              }
+            ],
+            "practice_format": "task_analysis",
+            "material_ids": [
+              "40000000-0000-4000-8000-000000000001",
+              "40000000-0000-4000-8000-000000000002"
+            ],
+            "teacher_preparation": "准备本次已有材料：彩笔、开口盒；明确归位位置。",
+            "feedback_guidance": "按已有教学安排反馈，并区分常规支持与追加成人提示。",
+            "recording_unit": "step",
+            "planned_opportunities": null,
+            "steps": [
+              {
+                "id": "1325a0e8-a787-5396-aece-ed6e2b4a4015",
+                "order": 1,
+                "instruction": "看一看彩笔、开口盒，选择一种材料。",
+                "expected_response": "选择材料",
+                "completion_criterion": "观察教师指定的操作是否完成",
+                "observation_focus": "完成情况及追加成人提示",
+                "demonstration": "",
+                "display_blocks": [
+                  {
+                    "type": "text",
+                    "text": "看一看彩笔、开口盒，选择一种材料。"
+                  }
+                ]
+              },
+              {
+                "id": "36d5ed17-0c9a-5d4d-8943-e76b971582f6",
+                "order": 2,
+                "instruction": "把选好的材料放回教师指定的位置。",
+                "expected_response": "将材料放至指定位置",
+                "completion_criterion": "观察教师指定的操作是否完成",
+                "observation_focus": "完成情况及追加成人提示",
+                "demonstration": "",
+                "display_blocks": [
+                  {
+                    "type": "text",
+                    "text": "把选好的材料放回教师指定的位置。"
+                  }
+                ]
+              }
+            ],
+            "knowledge_refs": []
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "id": "dd6dcae6-4f8d-52ae-967a-a103ae6ec992",
+        "title": "材料归位步骤单",
+        "type": "activity_steps",
+        "audience": "teacher",
+        "task_ids": [
+          "35ef54da-e34d-56ed-9152-dc7d6c570a21"
+        ],
+        "blocks": [
+          {
+            "type": "text",
+            "text": "选择材料 → 放回指定位置。项目示例，请教师核对。"
+          }
+        ]
+      }
+    ],
+    "references": [],
+    "goals": "学生能按顺序完成物品整理。",
+    "teaching_materials": "书包、课本、文具盒。",
+    "student_context": "按需要提供简短提示。",
+    "student_profile_ids": [],
+    "teaching_focus": "按顺序整理用品。",
+    "teaching_approach": "示范后练习并检查。",
+    "assessment_content": "观察整理过程。",
+    "assessment_criteria": "能按顺序完成。"
+  }
+}

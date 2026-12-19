@@ -1,0 +1,190 @@
+.preparation-edit-layout {
+  grid-template-columns: 1fr;
+}
+.preparation-edit-layout > div:first-child {
+  order: 2;
+}
+.preparation-edit-layout > div:last-child {
+  order: 1;
+}
+.plan-editor {
+  margin-top: 24px;
+}
+.plan-editor label,
+.task-editor > label,
+.editor-target > label {
+  display: grid;
+  gap: 7px;
+  font-size: 14px;
+  color: var(--muted);
+  margin: 14px 0;
+}
+.plan-editor .el-select {
+  width: 100%;
+}
+.editor-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 18px;
+}
+.editor-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.editor-activity {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background:  #f3f4f3;
+  margin: 20px 0;
+}
+.editor-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.editor-heading h3 {
+  margin: 0;
+}
+.editor-details {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 16px 0;
+  background: white;
+}
+.editor-details summary {
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--green);
+}
+.editor-details[open] > summary {
+  margin-bottom: 18px;
+}
+.editor-target,
+.editor-step {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin: 16px 0;
+  background: #ffffff;
+}
+.step-editor > label {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+  margin: 10px 0;
+}
+.quick-counts {
+  padding: 14px;
+  border: 1px solid #e6e8e8;
+  border-radius: 12px;
+  background: #f3f4f3;
+  margin: 16px 0;
+}
+.quick-counts strong {
+  font-size: 14px;
+}
+.quick-counts .report-actions {
+  gap: 8px;
+  margin-top: 10px;
+}
+.quick-counts .el-button {
+  margin-left: 0;
+}
+.observed-at-field {
+  margin: 16px 0;
+}
+.observed-at-field label {
+  display: grid;
+  gap: 7px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.observed-at-field label > input {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: white;
+  color: var(--ink);
+}
+.observed-at-field .el-date-editor.el-input {
+  width: 100%;
+  min-width: 0;
+}
+.archive-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.archive-filter-grid label {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.archive-filter-grid .el-date-editor,
+.archive-filter-grid .el-select {
+  width: 100%;
+}
+.archive-search .report-actions {
+  margin-top: 20px;
+}
+.report-card-excerpt {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.pending-reports {
+  margin-top: 30px;
+}
+.el-pagination {
+  justify-content: center;
+  margin: 26px 0;
+}
+@media (max-width: 760px) {
+  .editor-fields,
+  .archive-filter-grid {
+    grid-template-columns: 1fr;
+  }
+  .editor-activity {
+    padding: 16px;
+  }
+  .editor-step,
+  .editor-target {
+    padding: 12px;
+  }
+  .editor-heading > .el-button,
+  .editor-heading > div {
+    max-width: 100%;
+  }
+  .editor-heading .el-button {
+    margin-left: 0;
+    padding: 7px;
+  }
+  .quick-counts .report-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.page-title .report-actions {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: 58%;
+}
+@media (max-width: 760px) {
+  .page-title {
+    flex-wrap: wrap;
+  }
+  .page-title .report-actions {
+    max-width: none;
+    justify-content: flex-start;
+  }
+}

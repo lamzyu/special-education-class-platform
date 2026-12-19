@@ -1,0 +1,22 @@
+{
+  "title": "材料归位备课（待生成）",
+  "student_ids": [
+    "20000000-0000-4000-8000-000000000001"
+  ],
+  "planned_duration_min": 15,
+  "available_materials": [
+    {
+      "id": "40000000-0000-4000-8000-000000000001",
+      "name": "彩笔",
+      "quantity": null,
+      "asset_id": null
+    },
+    {
+      "id": "40000000-0000-4000-8000-000000000002",
+      "name": "开口盒",
+      "quantity": null,
+      "asset_id": null
+    }
+  ],
+  "previous_report_ids": []
+}

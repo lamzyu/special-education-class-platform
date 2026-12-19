@@ -1,0 +1,17 @@
+{
+  "contract_version": "1.0",
+  "request_id": "50000000-0000-4000-8000-000000000001",
+  "status": "succeeded",
+  "questions": [],
+  "result": {
+    "kind": "adjustment",
+    "data": {
+      "action": "simplify_instruction",
+      "summary": "将当前操作拆成两条提示",
+      "reason": "教师选择更细地拆分",
+      "instructions": ["拿起积木。", "把积木放进盒子。"],
+      "demonstration": ""
+    }
+  },
+  "error": null
+}

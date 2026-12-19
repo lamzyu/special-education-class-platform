@@ -1,0 +1,288 @@
+/* Small, feature-scoped extensions to the existing light workspace. */
+.counts-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0;
+}
+.counts-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+}
+.counts-fields .el-input-number {
+  width: 100%;
+}
+.observation-form > label {
+  display: block;
+  margin: 14px 0 6px;
+}
+.observation-form > .el-select,
+.asset-picker > .el-select {
+  width: 100%;
+}
+.segmented-control {
+  flex-wrap: wrap;
+}
+.material-editor {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+.asset-picker {
+  display: grid;
+  gap: 10px;
+  margin: 10px 0;
+}
+.asset-thumbnail {
+  width: 88px;
+  height: 70px;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+.asset-picker details {
+  font-size: 12px;
+}
+.asset-picker summary,
+.blocks-editor summary {
+  cursor: pointer;
+  color: var(--green);
+  padding: 8px 0;
+}
+.asset-picker input[type="file"] {
+  max-width: 100%;
+  margin-top: 10px;
+}
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+.table-scroll table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 12px;
+  text-align: left;
+}
+.table-scroll th,
+.table-scroll td {
+  padding: 10px;
+  border: 1px solid var(--line);
+  vertical-align: top;
+}
+.table-scroll th {
+  background: #f3f4f3;
+  white-space: nowrap;
+}
+.table-scroll small {
+  display: block;
+  color: var(--muted);
+}
+.statistics-table td:first-child {
+  min-width: 150px;
+}
+.statistics-table td button {
+  border: 0;
+  background: none;
+  white-space: nowrap;
+}
+.statistics-table {
+  margin: 18px 0;
+}
+.record-history a {
+  overflow-wrap: anywhere;
+}
+.source-report {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  margin-top: 14px;
+}
+.source-report p {
+  white-space: pre-wrap;
+  margin-top: 12px;
+}
+.teaching-blocks .teaching-text {
+  white-space: pre-wrap;
+}
+.teaching-blocks figure {
+  margin: 16px 0;
+}
+.teaching-blocks img {
+  max-width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+.teaching-blocks figcaption {
+  font-size: 12px;
+  color: var(--muted);
+}
+.blocks-editor {
+  margin: 14px 0;
+}
+.block-editor {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-top: 12px;
+}
+.print-document {
+  max-width: 1000px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.print-toolbar {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.print-document p {
+  white-space: pre-wrap;
+}
+.print-task {
+  break-inside: avoid;
+}
+.dynamic-graph {
+  min-height: 640px !important;
+}
+.dynamic-graph .graph-node {
+  width: 130px !important;
+  min-height: 64px !important;
+  padding: 10px !important;
+}
+.dynamic-graph .graph-lines {
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+.dynamic-graph .graph-lines text {
+  font-size: 2px;
+  fill: #626b72;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: #ffffff;
+  stroke-width: 1px;
+  stroke-linejoin: round;
+}
+.dynamic-graph .graph-lines line {
+  stroke: #e6e8e8;
+  stroke-width: 0.25;
+}
+.related-button {
+  width: 100%;
+  border: 1px solid var(--line);
+  text-align: left;
+  color: var(--green);
+  cursor: pointer;
+}
+.record-list-heading {
+  flex-wrap: wrap;
+}
+.report-layout > *,
+.classroom-focus-layout > * {
+  min-width: 0;
+}
+.preserve-lines {
+  white-space: pre-wrap;
+}
+@media (max-width: 760px) {
+  .counts-fields {
+    grid-template-columns: 1fr 1fr;
+  }
+  .dynamic-graph {
+    min-height: 780px !important;
+  }
+  .dynamic-graph .graph-node {
+    width: 92px !important;
+    min-height: 58px !important;
+  }
+  .dynamic-graph .graph-node strong {
+    font-size: 12px;
+  }
+  .print-document {
+    padding: 20px;
+  }
+  .report-actions {
+    flex-wrap: wrap;
+  }
+  .classroom-status-bar {
+    flex-wrap: wrap;
+  }
+}
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+  body {
+    background: white;
+    font-size: 11px;
+    color: #25282b;
+  }
+  .app-header,
+  .app-footer,
+  .print-toolbar,
+  .print-document .statistics-table button,
+  .no-print {
+    display: none !important;
+  }
+  .workspace {
+    padding: 0;
+    max-width: none;
+    min-height: 0;
+  }
+  .print-document {
+    border: 0;
+    padding: 0;
+    border-radius: 0;
+    max-width: none;
+  }
+  .print-document h1 {
+    font-size: 24px;
+  }
+  .print-document h2 {
+    font-size: 18px;
+  }
+  .print-document h3 {
+    font-size: 14px;
+  }
+  .table-scroll {
+    overflow: visible;
+  }
+  .table-scroll table {
+    font-size: 9px;
+  }
+  table tr,
+  figure {
+    break-inside: avoid;
+  }
+  thead {
+    display: table-header-group;
+  }
+  .print-document a {
+    color: inherit;
+  }
+  .print-document section {
+    border: 0;
+    padding: 0;
+  }
+  .print-document .teaching-blocks img {
+    max-height: 220px;
+  }
+  .print-document .plan-preview {
+    margin: 0;
+  }
+  .print-document .task {
+    break-inside: auto;
+  }
+  .record-history {
+    display: none;
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "protocol_version": "preparation.v1",
+  "request_id": "50000000-0000-4000-8000-000000000001",
+  "domain": "life_community",
+  "lesson": {
+    "id": "30000000-0000-4000-8000-000000000001",
+    "title": "材料归位备课（待生成）",
+    "student_ids": [
+      "20000000-0000-4000-8000-000000000001"
+    ],
+    "planned_duration_min": 15,
+    "available_materials": [
+      {
+        "id": "40000000-0000-4000-8000-000000000001",
+        "name": "彩笔",
+        "quantity": null,
+        "asset_id": null
+      },
+      {
+        "id": "40000000-0000-4000-8000-000000000002",
+        "name": "开口盒",
+        "quantity": null,
+        "asset_id": null
+      }
+    ],
+    "previous_report_ids": [],
+    "status": "draft",
+    "plan": null,
+    "plan_version": 0,
+    "record_version": 0,
+    "execution": {
+      "task_states": [],
+      "display_task_id": null,
+      "display_step_id": null,
+      "display_revision": 0
+    },
+    "created_at": "2026-10-24T09:00:00+08:00",
+    "updated_at": "2026-10-24T09:00:00+08:00"
+  },
+  "students": [
+    {
+      "id": "20000000-0000-4000-8000-000000000001",
+      "name": "示例学生",
+      "communication_modes": [
+        "action",
+        "aac",
+        "gesture"
+      ],
+      "goals": [
+        {
+          "id": "21000000-0000-4000-8000-000000000001",
+          "description": "在活动结束提示后，将学习材料放回对应图片标记的位置",
+          "criterion": "保留图片位置标记，5次机会中至少4次完成；是否需要追加成人提示另行记录。"
+        },
+        {
+          "id": "21000000-0000-4000-8000-000000000101",
+          "description": "在两种熟悉材料中，通过指认或沟通板表达自己的选择",
+          "criterion": "呈现两种材料并等待5秒，5次机会中至少3次作出可辨识选择；不要求口语回答。"
+        }
+      ],
+      "observed_abilities": [
+        "能用手指指向想要的绘本，也会把材料递给成人表达继续活动的意愿。",
+        "面对熟悉的一步指令和对应照片时，能在手势提示后完成取物、放入盒子的动作。",
+        "结束喜欢的活动时需要提前提示；同时呈现多件材料时容易停顿等待。"
+      ],
+      "usual_supports": [
+        "材料篮使用实物照片与一致的位置标记",
+        "先做—再做视觉提示，每次只给一步短指令",
+        "提供两项选择，指令后等待5秒再决定是否追加提示"
+      ],
+      "interests": [
+        "交通工具绘本",
+        "可配对的实物照片"
+      ],
+      "notes": "低年级课堂档案。优先使用动作、指认或沟通板回应；教师与学生并排操作，先提供选择再等待。活动转换前指向视觉流程中的下一项，完成后让学生自行移走当前标记。",
+      "revision": 1
+    }
+  ],
+  "previous_reports": [],
+  "inputs": {
+    "description": "学习材料归位",
+    "methods": [],
+    "supports": [],
+    "textbook": ""
+  },
+  "messages": [
+    {
+      "role": "teacher",
+      "text": "学生需要学习材料归位。"
+    }
+  ],
+  "stage": "generate",
+  "brief": {
+    "title": "材料整理",
+    "student_context": "以教师提供的信息为准",
+    "goals": "在提示逐步减少后按顺序完成洗手和材料归位",
+    "task_breakdown": "选择材料、找到位置、放回、检查",
+    "activity": "课堂整理情境",
+    "supports": "先示范，再按需要提供并逐渐减少提示",
+    "observation": "记录独立完成情况并观察迁移",
+    "unknowns": "起始能力需教师确认"
+  },
+  "teaching_references": [
+    {
+      "ability": "洗手操作顺序",
+      "methods": [
+        "任务分析"
+      ],
+      "excerpt": "学生分组到洗手池依次练习。",
+      "source": {
+        "knowledge_id": "graph-example",
+        "title": "生活适应：洗手的正确顺序",
+        "source_title": "项目示例教案",
+        "source_url": null,
+        "source_locator": "洗手课 · 实际练习 · 轮流洗手",
+        "source_kind": "project_example",
+        "review_status": "draft"
+      },
+      "ability_groups": [
+        "理解与操作",
+        "顺序与规律"
+      ],
+      "match_type": "direct"
+    }
+  ]
+}

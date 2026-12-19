@@ -1,0 +1,28 @@
+{
+  "id": "life_community_simulated_shopping_v1",
+  "title": "校内模拟购物与求助",
+  "category": "task_design",
+  "target_skills": [
+    "社区参与",
+    "购物流程",
+    "求助"
+  ],
+  "prerequisites": [
+    "已明确是模拟活动；真实金额、价格、场所和陪同条件按教师提供信息使用。"
+  ],
+  "content_md": "## 适用条件\n已明确是模拟活动；真实金额、价格、场所和陪同条件按教师提供信息使用。\n\n## 教学操作\n以需求选择、询问、排队、付款或领取、检查物品组织流程；无价格资料可用不含计价的模拟交换，不能虚构当地价格或实际交易。\n\n## 个别化支持\n按学生资料安排选择数量、等待支持及求助方式；不默认会识字、算钱或使用手机。\n\n## 观察与完成条件\n选物、遵守模拟流程、求助各有可观察标准；计划机会不代表真实购物表现。\n\n## 学生材料联动\n学生购物步骤卡和选择/求助词条、教师流程及记录表对应真实任务。\n\n## 常见误用与边界\n不索取真实银行卡、账号或住址，不把模拟成功写成能够独立购物。\n\n## 来源与审核\n本项目自编教学设计草稿，不是外部研究结论，未经专业审核。供教师依据学生实际核对，不构成学生已掌握能力、实际观察数据或疗效承诺。",
+  "related_ids": [],
+  "sources": [
+    {
+      "knowledge_id": "life_community_simulated_shopping_v1",
+      "title": "校内模拟购物与求助",
+      "source_title": "本项目自编教学知识草稿",
+      "source_url": null,
+      "source_locator": "agent-service/knowledge/three-domains-v1/life_community/life_community_simulated_shopping_v1.json#content_md",
+      "source_kind": "project_example",
+      "review_status": "draft"
+    }
+  ],
+  "review_status": "draft",
+  "version": "1.0"
+}

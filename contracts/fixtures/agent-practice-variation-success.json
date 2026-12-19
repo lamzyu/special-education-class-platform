@@ -1,0 +1,19 @@
+{
+  "contract_version": "1.0",
+  "request_id": "50000000-0000-4000-8000-000000000001",
+  "status": "succeeded",
+  "questions": [],
+  "result": {
+    "kind": "adjustment",
+    "data": {
+      "action": "practice_variation",
+      "summary": "变换练习方式",
+      "reason": "保留比较长短的教学目标",
+      "instructions": [
+        "将两条纸带左右交换，把一端对齐，再找出较长的一条。"
+      ],
+      "demonstration": ""
+    }
+  },
+  "error": null
+}

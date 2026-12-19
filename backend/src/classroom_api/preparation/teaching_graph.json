@@ -1,0 +1,1056 @@
+{
+  "ability_groups": {
+    "observation-comparison": "观察与比较",
+    "classification-quantity": "分类与数量",
+    "sequence-pattern": "顺序与规律",
+    "reading-retelling": "阅读与讲述",
+    "expression-cooperation": "表达与协作",
+    "understanding-operation": "理解与操作",
+    "arts-appreciation-expression": "艺术感受与表现"
+  },
+  "methods": {
+    "task-analysis": "任务分析",
+    "naturalistic-intervention": "自然情境教学",
+    "prompting-support": "提示与逐步撤除"
+  },
+  "abilities": [
+    {
+      "id": "ability-01",
+      "label": "点数与按数取物",
+      "aliases": [
+        "点数",
+        "数一数",
+        "按数取物",
+        "一一对应",
+        "数量匹配"
+      ],
+      "group_ids": [
+        "classification-quantity"
+      ],
+      "links": [
+        {
+          "lesson_id": "a930f738-fd66-5085-ad40-cfb431f10f78",
+          "task_id": "2e7514a6-c2e4-5446-ace4-cf996f6869ed",
+          "domains": [
+            "academic",
+            "reasoning"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-02",
+      "label": "按数量领取物品",
+      "aliases": [
+        "按数取",
+        "领取用品",
+        "拿几个",
+        "按数量取",
+        "分发用品"
+      ],
+      "group_ids": [
+        "classification-quantity",
+        "understanding-operation"
+      ],
+      "links": [
+        {
+          "lesson_id": "a930f738-fd66-5085-ad40-cfb431f10f78",
+          "task_id": "eea7738b-31f3-557b-99de-98014cf0bd46",
+          "domains": [
+            "academic",
+            "life_community"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-03",
+      "label": "洗手操作顺序",
+      "aliases": [
+        "洗手",
+        "清洁双手",
+        "手部清洁",
+        "手心手背"
+      ],
+      "group_ids": [
+        "understanding-operation",
+        "sequence-pattern"
+      ],
+      "links": [
+        {
+          "lesson_id": "f41b8d86-3654-4896-a579-e9d4543a0518",
+          "task_id": "d28c5f4e-b523-441a-990e-3173f110c95e",
+          "domains": [
+            "life_community",
+            "reasoning"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-04",
+      "label": "比较数量多少",
+      "aliases": [
+        "比较多少",
+        "多少",
+        "数量比较",
+        "多与少",
+        "哪个多"
+      ],
+      "group_ids": [
+        "classification-quantity",
+        "observation-comparison"
+      ],
+      "links": [
+        {
+          "lesson_id": "89910822-9c91-4a76-b216-79de254ccd12",
+          "task_id": "2621844a-5557-4452-bb9f-0f5c076f860d",
+          "domains": [
+            "academic",
+            "reasoning"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-05",
+      "label": "听节拍开始停止",
+      "aliases": [
+        "节奏",
+        "节拍",
+        "跟拍",
+        "乐器合奏",
+        "开始和停止"
+      ],
+      "group_ids": [
+        "arts-appreciation-expression",
+        "sequence-pattern"
+      ],
+      "links": [
+        {
+          "lesson_id": "60093df5-94d9-4652-85fc-18aaab5c0deb",
+          "task_id": "f2a3c9e5-3461-444d-a28f-c7c3a1321b07",
+          "domains": [
+            "arts",
+            "reasoning"
+          ],
+          "method_ids": [
+            "prompting-support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-06",
+      "label": "观察比较叶子",
+      "aliases": [
+        "叶子",
+        "叶片",
+        "校园植物",
+        "植物观察",
+        "观察植物"
+      ],
+      "group_ids": [
+        "observation-comparison"
+      ],
+      "links": [
+        {
+          "lesson_id": "244a4979-f0d4-5c99-b81f-fa5e27ca242b",
+          "task_id": "103cf106-c13e-5dcd-b9f2-b80ef2c1b105",
+          "domains": [
+            "academic",
+            "reasoning"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-07",
+      "label": "运用点线表现",
+      "aliases": [
+        "点和线",
+        "点线",
+        "线条绘画",
+        "春天绘画",
+        "花草绘画"
+      ],
+      "group_ids": [
+        "arts-appreciation-expression"
+      ],
+      "links": [
+        {
+          "lesson_id": "a01d973e-9a05-4f72-a3d2-1282fe213804",
+          "task_id": "0931153e-8826-4641-a281-a6faa25ae5d4",
+          "domains": [
+            "arts"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-08",
+      "label": "按需要选择商品",
+      "aliases": [
+        "购物",
+        "买东西",
+        "买商品",
+        "选商品",
+        "选择商品",
+        "选购",
+        "找商品",
+        "找到商品",
+        "找到两件商品",
+        "按清单",
+        "找物品",
+        "寻找物品",
+        "商店"
+      ],
+      "group_ids": [
+        "understanding-operation"
+      ],
+      "links": [
+        {
+          "lesson_id": "de9d99d5-f951-5844-b3e7-dfd430ff029a",
+          "task_id": "f623b133-fc3d-5db6-9577-b42bca803160",
+          "domains": [
+            "life_community",
+            "communication"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-09",
+      "label": "表达需要并求助",
+      "aliases": [
+        "求助",
+        "问店员",
+        "请店员帮忙",
+        "询问店员",
+        "找不到商品"
+      ],
+      "group_ids": [
+        "expression-cooperation"
+      ],
+      "links": [
+        {
+          "lesson_id": "de9d99d5-f951-5844-b3e7-dfd430ff029a",
+          "task_id": "f623b133-fc3d-5db6-9577-b42bca803160",
+          "domains": [
+            "life_community",
+            "communication"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-10",
+      "label": "比较物品长短",
+      "aliases": [
+        "长短",
+        "比较长度",
+        "比较长短",
+        "长和短",
+        "测量"
+      ],
+      "group_ids": [
+        "observation-comparison"
+      ],
+      "links": [
+        {
+          "lesson_id": "651e7526-d82b-5128-b4e4-b0a3d6a84737",
+          "task_id": "ea553202-9e54-5136-9267-deb48518e597",
+          "domains": [
+            "academic",
+            "reasoning"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-11",
+      "label": "辨认课堂物品用途",
+      "aliases": [
+        "学习用品",
+        "课堂用品",
+        "教学用品",
+        "铅笔橡皮",
+        "文具",
+        "物品用途"
+      ],
+      "group_ids": [
+        "understanding-operation"
+      ],
+      "links": [
+        {
+          "lesson_id": "a1c51e61-b131-4ef4-a740-26d873ecd2f9",
+          "task_id": "5a33f700-5c24-4450-935a-73f01c519d8f",
+          "domains": [
+            "academic",
+            "life_community",
+            "communication"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-12",
+      "label": "故事图片排序",
+      "aliases": [
+        "故事顺序",
+        "故事排序",
+        "图片排序",
+        "故事先后",
+        "绘本排序",
+        "排列故事",
+        "按顺序表达",
+        "先后顺序",
+        "排列顺序"
+      ],
+      "group_ids": [
+        "reading-retelling",
+        "sequence-pattern"
+      ],
+      "links": [
+        {
+          "lesson_id": "b79ea3e3-74d6-48ee-a326-cfeb88f3ca96",
+          "task_id": "fe10adc1-a7ad-4cb1-83f4-b884a6e89f40",
+          "domains": [
+            "academic",
+            "communication",
+            "reasoning"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-13",
+      "label": "观察讲述故事",
+      "aliases": [
+        "读绘本",
+        "阅读绘本",
+        "绘本",
+        "图画故事",
+        "看图讲故事",
+        "故事人物"
+      ],
+      "group_ids": [
+        "reading-retelling"
+      ],
+      "links": [
+        {
+          "lesson_id": "b79ea3e3-74d6-48ee-a326-cfeb88f3ca96",
+          "task_id": "06d02e35-a1e9-411b-b312-1881c87c3f66",
+          "domains": [
+            "academic",
+            "communication"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-14",
+      "label": "图形辨认和分类",
+      "aliases": [
+        "圆形",
+        "正方形",
+        "形状",
+        "图形",
+        "几何图形",
+        "图形分类"
+      ],
+      "group_ids": [
+        "classification-quantity",
+        "observation-comparison"
+      ],
+      "links": [
+        {
+          "lesson_id": "9d569179-ec45-459c-90a4-212a463908e7",
+          "task_id": "5e877fcb-109e-4b21-816a-30391cda50ad",
+          "domains": [
+            "academic",
+            "reasoning"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-15",
+      "label": "向同伴提出请求",
+      "aliases": [
+        "借东西",
+        "借用",
+        "借彩笔",
+        "借物",
+        "向同伴请求",
+        "向同伴求助"
+      ],
+      "group_ids": [
+        "expression-cooperation"
+      ],
+      "links": [
+        {
+          "lesson_id": "4d69c1f3-d834-461c-a4b6-e6c724a349f7",
+          "task_id": "cdd549ba-b1b7-4775-91a1-ab87ef05f5ec",
+          "domains": [
+            "communication",
+            "life_community"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-16",
+      "label": "叶片拼贴与排列",
+      "aliases": [
+        "树叶拼贴",
+        "叶子拼贴",
+        "树叶贴画",
+        "叶片拼贴",
+        "拼贴画"
+      ],
+      "group_ids": [
+        "arts-appreciation-expression"
+      ],
+      "links": [
+        {
+          "lesson_id": "213006d3-47ef-473a-ad38-66f9f12a9cc2",
+          "task_id": "c9f54312-85b2-4e20-9d54-6adbdb6a7ad5",
+          "domains": [
+            "arts",
+            "reasoning"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-17",
+      "label": "一天活动的时间顺序",
+      "aliases": [
+        "一天中的时间",
+        "早晨中午下午",
+        "一天顺序",
+        "活动先后",
+        "作息顺序",
+        "时间排序",
+        "先后顺序",
+        "排列顺序"
+      ],
+      "group_ids": [
+        "sequence-pattern"
+      ],
+      "links": [
+        {
+          "lesson_id": "1f58e021-b313-4513-81a8-fce947d38b71",
+          "task_id": "2b211acd-84f9-485b-acd1-5af43fe53536",
+          "domains": [
+            "academic",
+            "reasoning",
+            "communication"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-18",
+      "label": "共同特征分类",
+      "aliases": [
+        "按颜色分类",
+        "颜色分类",
+        "物品分类",
+        "分类物品",
+        "共同特征分类",
+        "按用途分类",
+        "相同颜色放一起",
+        "按类别分组"
+      ],
+      "group_ids": [
+        "classification-quantity"
+      ],
+      "links": [
+        {
+          "reference_id": "practice-18",
+          "domains": [
+            "academic",
+            "reasoning"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-19",
+      "label": "向同伴逐一分发物品",
+      "aliases": [
+        "平均分给同伴",
+        "平均分配",
+        "一人一份",
+        "每人一份",
+        "分给同学",
+        "逐一分发",
+        "分发材料"
+      ],
+      "group_ids": [
+        "classification-quantity",
+        "expression-cooperation",
+        "understanding-operation"
+      ],
+      "links": [
+        {
+          "reference_id": "practice-19",
+          "domains": [
+            "academic",
+            "reasoning",
+            "life_community"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-20",
+      "label": "观察并记录植物变化",
+      "aliases": [
+        "植物生长",
+        "植物变化",
+        "种子发芽",
+        "绿豆发芽",
+        "观察种子",
+        "观察植物生长",
+        "记录植物变化"
+      ],
+      "group_ids": [
+        "observation-comparison"
+      ],
+      "links": [
+        {
+          "reference_id": "practice-20",
+          "domains": [
+            "academic",
+            "reasoning"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-21",
+      "label": "辨认食物并表达选择",
+      "aliases": [
+        "认识食物",
+        "辨认食物",
+        "认识蔬菜",
+        "认识水果",
+        "选择食物",
+        "选择蔬果",
+        "食物选择",
+        "表达食物选择"
+      ],
+      "group_ids": [
+        "understanding-operation",
+        "expression-cooperation"
+      ],
+      "links": [
+        {
+          "reference_id": "practice-21",
+          "domains": [
+            "academic",
+            "life_community",
+            "communication"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-22",
+      "label": "理解并执行课堂指令",
+      "aliases": [
+        "理解课堂指令",
+        "执行课堂指令",
+        "听懂指令",
+        "按照指令",
+        "按指令",
+        "一步指令",
+        "两步指令",
+        "听指令"
+      ],
+      "group_ids": [
+        "understanding-operation"
+      ],
+      "links": [
+        {
+          "reference_id": "practice-22",
+          "domains": [
+            "academic",
+            "communication"
+          ],
+          "method_ids": [
+            "prompting-support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-23",
+      "label": "围绕共同话题轮流表达",
+      "aliases": [
+        "轮流表达",
+        "轮流交流",
+        "轮流发言",
+        "轮流说",
+        "轮流回答",
+        "共同话题",
+        "轮流讲",
+        "轮流回应"
+      ],
+      "group_ids": [
+        "expression-cooperation"
+      ],
+      "links": [
+        {
+          "reference_id": "practice-23",
+          "domains": [
+            "academic",
+            "communication"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-24",
+      "label": "表达暂停或结束的需要",
+      "aliases": [
+        "表达暂停",
+        "需要休息",
+        "想休息",
+        "请求休息",
+        "表达休息",
+        "暂停活动",
+        "结束活动",
+        "表达停止",
+        "想停下来"
+      ],
+      "group_ids": [
+        "expression-cooperation"
+      ],
+      "links": [
+        {
+          "reference_id": "practice-24",
+          "domains": [
+            "communication",
+            "life_community",
+            "arts"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-25",
+      "label": "听辨并模仿声音强弱",
+      "aliases": [
+        "声音强弱",
+        "强弱",
+        "大声小声",
+        "声音大小",
+        "轻声重声",
+        "轻拍重拍",
+        "大声和小声"
+      ],
+      "group_ids": [
+        "arts-appreciation-expression"
+      ],
+      "links": [
+        {
+          "reference_id": "practice-25",
+          "domains": [
+            "arts",
+            "reasoning"
+          ],
+          "method_ids": [
+            "prompting-support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-26",
+      "label": "按规律排列和接着排",
+      "aliases": [
+        "按规律排列",
+        "规律排列",
+        "接着排",
+        "交替排列",
+        "排列规律",
+        "图案规律",
+        "节奏规律",
+        "红蓝红蓝",
+        "继续排列"
+      ],
+      "group_ids": [
+        "sequence-pattern"
+      ],
+      "links": [
+        {
+          "reference_id": "practice-26",
+          "domains": [
+            "academic",
+            "reasoning",
+            "arts"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-27",
+      "label": "观察并描述天气",
+      "aliases": [
+        "观察天气",
+        "描述天气",
+        "认识天气",
+        "晴天雨天",
+        "晴天和雨天",
+        "天气情况",
+        "今天的天气"
+      ],
+      "group_ids": [
+        "observation-comparison",
+        "expression-cooperation"
+      ],
+      "links": [
+        {
+          "reference_id": "practice-27",
+          "domains": [
+            "academic",
+            "communication",
+            "life_community"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-28",
+      "label": "观察表达作品颜色与形状",
+      "aliases": [
+        "描述作品",
+        "介绍作品",
+        "分享作品",
+        "作品颜色",
+        "作品形状",
+        "画面颜色",
+        "画面形状",
+        "表达作品"
+      ],
+      "group_ids": [
+        "arts-appreciation-expression",
+        "expression-cooperation"
+      ],
+      "links": [
+        {
+          "reference_id": "practice-28",
+          "domains": [
+            "arts",
+            "communication"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-29",
+      "label": "认读教室常见事物的词语",
+      "aliases": [
+        "《教室》",
+        "教室里的词语",
+        "认读教室物品"
+      ],
+      "textbook_topics": [
+        "教室"
+      ],
+      "group_ids": [
+        "reading-retelling",
+        "understanding-operation"
+      ],
+      "links": [
+        {
+          "reference_id": "pep-classroom-words",
+          "domains": [
+            "academic",
+            "communication"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-30",
+      "label": "观察天空并描述看到的景象",
+      "aliases": [
+        "蓝天白云",
+        "描述天空",
+        "观察天空中的云"
+      ],
+      "textbook_topics": [
+        "蓝天白云"
+      ],
+      "group_ids": [
+        "observation-comparison",
+        "reading-retelling"
+      ],
+      "links": [
+        {
+          "reference_id": "pep-blue-sky",
+          "domains": [
+            "academic",
+            "communication"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-31",
+      "label": "观察秋天校园并讲述所见",
+      "aliases": [
+        "秋天的校园",
+        "观察秋天校园",
+        "秋季校园变化"
+      ],
+      "textbook_topics": [
+        "秋天的校园"
+      ],
+      "group_ids": [
+        "observation-comparison",
+        "reading-retelling"
+      ],
+      "links": [
+        {
+          "reference_id": "pep-autumn-campus",
+          "domains": [
+            "academic",
+            "communication"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-32",
+      "label": "在共同活动中说清自己需要的东西",
+      "aliases": [
+        "口语交际表达需求",
+        "口语交际：表达需求",
+        "表达需求",
+        "说出自己需要什么"
+      ],
+      "textbook_topics": [
+        "表达需求"
+      ],
+      "group_ids": [
+        "expression-cooperation"
+      ],
+      "links": [
+        {
+          "reference_id": "pep-express-needs",
+          "domains": [
+            "academic",
+            "communication",
+            "life_community"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-33",
+      "label": "通过一一配对比较两组物品多少",
+      "aliases": [
+        "比多少（一）",
+        "比多少(一)",
+        "一一配对比较多少",
+        "一一对应比多少"
+      ],
+      "textbook_topics": [
+        "比多少（一）",
+        "比多少(一)"
+      ],
+      "group_ids": [
+        "classification-quantity",
+        "observation-comparison"
+      ],
+      "links": [
+        {
+          "reference_id": "pep-compare-amounts",
+          "domains": [
+            "academic",
+            "reasoning"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-34",
+      "label": "把物品一端对齐后比较长短",
+      "aliases": [
+        "比长短",
+        "对齐一端",
+        "一端对齐比长短"
+      ],
+      "textbook_topics": [
+        "比长短"
+      ],
+      "group_ids": [
+        "observation-comparison"
+      ],
+      "links": [
+        {
+          "reference_id": "pep-compare-lengths",
+          "domains": [
+            "academic",
+            "reasoning"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-35",
+      "label": "根据用途选取并使用学习用品",
+      "aliases": [
+        "我的学习用具",
+        "根据用途选择文具",
+        "按用途选学习用具"
+      ],
+      "textbook_topics": [
+        "我的学习用具"
+      ],
+      "group_ids": [
+        "understanding-operation"
+      ],
+      "links": [
+        {
+          "reference_id": "pep-school-supplies",
+          "domains": [
+            "academic",
+            "life_community"
+          ],
+          "method_ids": [
+            "naturalistic-intervention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ability-36",
+      "label": "在餐前或活动后按顺序洗手",
+      "aliases": [
+        "餐前洗手",
+        "饭前洗手",
+        "活动后洗手",
+        "生活适应洗手"
+      ],
+      "textbook_topics": [
+        "洗手"
+      ],
+      "group_ids": [
+        "understanding-operation",
+        "sequence-pattern"
+      ],
+      "links": [
+        {
+          "reference_id": "pep-handwashing-sequence",
+          "domains": [
+            "academic",
+            "life_community"
+          ],
+          "method_ids": [
+            "task-analysis"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2026-10-27",
+  "region": "cn-southwest-2",
+  "contract_version": "1.0",
+  "website_integrated": true,
+  "deployed": true,
+  "applications": [
+    {
+      "role": "教学统筹",
+      "name": "特教课堂-教学统筹V1",
+      "id": "dce7cb2c-56b3-4e7e-a90a-eaf73ae37d0e",
+      "version": "v0.8-knowledge-fix",
+      "validation": "published_live_prepare_blocked_by_internal_iam",
+      "intent_mode": "llm",
+      "children": [
+        {
+          "operation": "prepare",
+          "app_id": "78d6110f-1e37-45f4-ac19-5b1c7a29102e",
+          "version_id": "1793109140874",
+          "after_execution": "continue"
+        },
+        {
+          "operation": "adjust",
+          "app_id": "d56be850-5b6d-471b-a715-0ecb9b5ff5f5",
+          "version_id": "1793111799343",
+          "after_execution": "continue",
+          "operations": [
+            "adjust",
+            "revise"
+          ]
+        },
+        {
+          "operation": "report",
+          "app_id": "9db52558-7945-422e-b520-52b3c1f0e6c8",
+          "version_id": "1793112019510",
+          "after_execution": "continue"
+        }
+      ]
+    },
+    {
+      "roles": [
+        "课程规划",
+        "教学实施"
+      ],
+      "name": "特教课堂-备课协作V1",
+      "id": "78d6110f-1e37-45f4-ac19-5b1c7a29102e",
+      "version": "v1.5-knowledge-fix",
+      "validation": "published_live_prepare_blocked_by_internal_iam",
+      "version_id": "1793109140874"
+    },
+    {
+      "role": "教学实施/课堂调整",
+      "name": "特教课堂-课堂调整V1",
+      "id": "d56be850-5b6d-471b-a715-0ecb9b5ff5f5",
+      "version": "v0.8-knowledge-fix",
+      "validation": "published_not_functionally_tested_this_revision",
+      "version_id": "1793111799343"
+    },
+    {
+      "role": "记录与报告",
+      "name": "特教课堂-记录与报告V1",
+      "id": "9db52558-7945-422e-b520-52b3c1f0e6c8",
+      "version": "v0.6-knowledge-fix",
+      "validation": "published_not_functionally_tested_this_revision",
+      "version_id": "1793112019510"
+    }
+  ],
+  "runtime_name": "classroom-teaching-v1",
+  "verification": {
+    "scope": "knowledge_integration",
+    "status": "blocked",
+    "live_calls": 1,
+    "operation": "prepare",
+    "request_id": "1de5cd35-22b8-44cb-81b5-c6e94c0756e3",
+    "http_status": 200,
+    "last_completed_events": [
+      "task_start",
+      "workflow_start"
+    ],
+    "error_code": "AgentArts.105011",
+    "downstream_error_code": "APIG.0301",
+    "reason": "Internal service request is missing IAM authorization header",
+    "failing_node": "not identified by the published API event stream",
+    "knowledge_retrieval_and_citations_verified": false,
+    "repeat_calls": 0
+  },
+  "knowledge_base": {
+    "id": "ad2096394c184e39bf9b0cf6cd360623",
+    "name": "特教教学知识库60条_内容审阅版",
+    "document_count": 60
+  },
+  "previous_verification": {
+    "scope": "plan_revision_before_knowledge_integration",
+    "status": "passed",
+    "live_calls": 1,
+    "operation": "revise",
+    "teacher_instruction": "preserved",
+    "unaffected_task_and_resource": "unchanged",
+    "resources": "updated_or_removed",
+    "record_template": "blank",
+    "adoption_and_classroom_display": "passed",
+    "frontend_typecheck": "passed",
+    "contract_check": "passed"
+  }
+}

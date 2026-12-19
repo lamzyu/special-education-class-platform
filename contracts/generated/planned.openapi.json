@@ -1,0 +1,138 @@
+{
+  "components": {
+    "schemas": {
+      "Envelope[Transcription]": {
+        "properties": {
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Transcription"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Error"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          }
+        },
+        "required": [
+          "data"
+        ],
+        "title": "Envelope[Transcription]",
+        "type": "object"
+      },
+      "Error": {
+        "properties": {
+          "code": {
+            "title": "Code",
+            "type": "string"
+          },
+          "fields": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Fields",
+            "type": "array"
+          },
+          "message": {
+            "title": "Message",
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "message",
+          "fields"
+        ],
+        "title": "Error",
+        "type": "object"
+      },
+      "Transcription": {
+        "description": "Proposed extension: temporary transcript; a teacher must review before RecordCreate.",
+        "properties": {
+          "language": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Language"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "text",
+          "language"
+        ],
+        "title": "Transcription",
+        "type": "object"
+      }
+    }
+  },
+  "info": {
+    "title": "Classroom design-only contracts (NOT IMPLEMENTED)",
+    "version": "1.0-planned"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/api/v1/transcriptions": {
+      "post": {
+        "operationId": "transcribeAudio",
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "properties": {
+                  "file": {
+                    "format": "binary",
+                    "type": "string"
+                  },
+                  "language": {
+                    "default": "zh",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "file"
+                ],
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Envelope[Transcription]"
+                }
+              }
+            },
+            "description": "预留成功响应；当前服务不提供此能力"
+          }
+        },
+        "summary": "设计预留，未实现：transcribeAudio",
+        "x-implementation-status": "planned"
+      }
+    }
+  }
+}

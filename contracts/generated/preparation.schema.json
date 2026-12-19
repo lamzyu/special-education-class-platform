@@ -1,0 +1,2169 @@
+{
+  "$defs": {
+    "Activity": {
+      "properties": {
+        "activity_type": {
+          "enum": [
+            "individual",
+            "group",
+            "routine"
+          ],
+          "title": "Activity Type",
+          "type": "string"
+        },
+        "duration_min": {
+          "exclusiveMinimum": 0,
+          "title": "Duration Min",
+          "type": "integer"
+        },
+        "group_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Group Id"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "order": {
+          "exclusiveMinimum": 0,
+          "title": "Order",
+          "type": "integer"
+        },
+        "participant_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Participant Ids",
+          "type": "array"
+        },
+        "tasks": {
+          "items": {
+            "$ref": "#/$defs/Task"
+          },
+          "minItems": 1,
+          "title": "Tasks",
+          "type": "array"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "order",
+        "activity_type",
+        "duration_min",
+        "participant_ids",
+        "group_id",
+        "tasks"
+      ],
+      "title": "Activity",
+      "type": "object"
+    },
+    "ActivitySummary": {
+      "properties": {
+        "activity_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Activity Id",
+          "type": "string"
+        },
+        "adjustment_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Adjustment Ids",
+          "type": "array"
+        },
+        "record_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Record Ids",
+          "type": "array"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "activity_id",
+        "text",
+        "record_ids",
+        "adjustment_ids"
+      ],
+      "title": "ActivitySummary",
+      "type": "object"
+    },
+    "AdjustmentSummary": {
+      "properties": {
+        "adjustment_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Adjustment Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "adjustment_id",
+        "text"
+      ],
+      "title": "AdjustmentSummary",
+      "type": "object"
+    },
+    "BasicInfo": {
+      "properties": {
+        "birth_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Birth Date"
+        },
+        "grade": {
+          "default": "",
+          "title": "Grade",
+          "type": "string"
+        },
+        "guardian": {
+          "default": "",
+          "title": "Guardian",
+          "type": "string"
+        }
+      },
+      "title": "BasicInfo",
+      "type": "object"
+    },
+    "ClassroomDisplayAdjustment": {
+      "properties": {
+        "demonstration": {
+          "default": "",
+          "title": "Demonstration",
+          "type": "string"
+        },
+        "instructions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Instructions",
+          "type": "array"
+        },
+        "previous_display": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PreviousPracticeDisplay"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "step_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Step Id",
+          "type": "string"
+        },
+        "task_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Task Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "task_id",
+        "step_id"
+      ],
+      "title": "ClassroomDisplayAdjustment",
+      "type": "object"
+    },
+    "Counts": {
+      "properties": {
+        "completed_unknown_prompt": {
+          "minimum": 0,
+          "title": "Completed Unknown Prompt",
+          "type": "integer"
+        },
+        "independent": {
+          "minimum": 0,
+          "title": "Independent",
+          "type": "integer"
+        },
+        "not_completed": {
+          "minimum": 0,
+          "title": "Not Completed",
+          "type": "integer"
+        },
+        "not_observed": {
+          "minimum": 0,
+          "title": "Not Observed",
+          "type": "integer"
+        },
+        "not_run": {
+          "minimum": 0,
+          "title": "Not Run",
+          "type": "integer"
+        },
+        "prompted": {
+          "minimum": 0,
+          "title": "Prompted",
+          "type": "integer"
+        },
+        "unknown": {
+          "minimum": 0,
+          "title": "Unknown",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "independent",
+        "prompted",
+        "completed_unknown_prompt",
+        "not_completed",
+        "not_observed",
+        "not_run",
+        "unknown"
+      ],
+      "title": "Counts",
+      "type": "object"
+    },
+    "Error": {
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "fields": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Fields",
+          "type": "array"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "message",
+        "fields"
+      ],
+      "title": "Error",
+      "type": "object"
+    },
+    "ExecutionState": {
+      "properties": {
+        "display_adjustments": {
+          "items": {
+            "$ref": "#/$defs/ClassroomDisplayAdjustment"
+          },
+          "title": "Display Adjustments",
+          "type": "array"
+        },
+        "display_hint_index": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Display Hint Index",
+          "type": "integer"
+        },
+        "display_revision": {
+          "minimum": 0,
+          "title": "Display Revision",
+          "type": "integer"
+        },
+        "display_step_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Display Step Id"
+        },
+        "display_task_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Display Task Id"
+        },
+        "split_task_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Split Task Ids",
+          "type": "array"
+        },
+        "task_states": {
+          "items": {
+            "$ref": "#/$defs/TaskState"
+          },
+          "title": "Task States",
+          "type": "array"
+        }
+      },
+      "required": [
+        "task_states",
+        "display_task_id",
+        "display_step_id",
+        "display_revision"
+      ],
+      "title": "ExecutionState",
+      "type": "object"
+    },
+    "Goal": {
+      "properties": {
+        "criterion": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Criterion"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "description",
+        "criterion"
+      ],
+      "title": "Goal",
+      "type": "object"
+    },
+    "Group": {
+      "properties": {
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "student_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Student Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "student_ids"
+      ],
+      "title": "Group",
+      "type": "object"
+    },
+    "GroupSummary": {
+      "properties": {
+        "group_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Group Id",
+          "type": "string"
+        },
+        "record_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Record Ids",
+          "type": "array"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "group_id",
+        "text",
+        "record_ids"
+      ],
+      "title": "GroupSummary",
+      "type": "object"
+    },
+    "ImageBlock": {
+      "properties": {
+        "alt": {
+          "title": "Alt",
+          "type": "string"
+        },
+        "asset_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Asset Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "image",
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "asset_id",
+        "alt"
+      ],
+      "title": "ImageBlock",
+      "type": "object"
+    },
+    "KnowledgeRef": {
+      "properties": {
+        "knowledge_id": {
+          "title": "Knowledge Id",
+          "type": "string"
+        },
+        "review_status": {
+          "enum": [
+            "draft",
+            "reviewed"
+          ],
+          "title": "Review Status",
+          "type": "string"
+        },
+        "source_kind": {
+          "enum": [
+            "research",
+            "guide",
+            "teacher_experience",
+            "project_example"
+          ],
+          "title": "Source Kind",
+          "type": "string"
+        },
+        "source_locator": {
+          "title": "Source Locator",
+          "type": "string"
+        },
+        "source_title": {
+          "title": "Source Title",
+          "type": "string"
+        },
+        "source_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Url"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "knowledge_id",
+        "title",
+        "source_title",
+        "source_url",
+        "source_locator",
+        "source_kind",
+        "review_status"
+      ],
+      "title": "KnowledgeRef",
+      "type": "object"
+    },
+    "Lesson": {
+      "properties": {
+        "available_materials": {
+          "items": {
+            "$ref": "#/$defs/Material"
+          },
+          "title": "Available Materials",
+          "type": "array"
+        },
+        "copied_from_lesson_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Copied From Lesson Id"
+        },
+        "copied_from_plan_version": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Copied From Plan Version"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "execution": {
+          "$ref": "#/$defs/ExecutionState"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "plan": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LessonPlan"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "plan_version": {
+          "minimum": 0,
+          "title": "Plan Version",
+          "type": "integer"
+        },
+        "planned_duration_min": {
+          "exclusiveMinimum": 0,
+          "title": "Planned Duration Min",
+          "type": "integer"
+        },
+        "previous_report_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Previous Report Ids",
+          "type": "array"
+        },
+        "record_version": {
+          "minimum": 0,
+          "title": "Record Version",
+          "type": "integer"
+        },
+        "snapshot_origin": {
+          "default": "none",
+          "enum": [
+            "captured",
+            "migration",
+            "none"
+          ],
+          "title": "Snapshot Origin",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "ready",
+            "in_progress",
+            "completed"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "student_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Student Ids",
+          "type": "array"
+        },
+        "student_snapshots": {
+          "items": {
+            "$ref": "#/$defs/Student"
+          },
+          "title": "Student Snapshots",
+          "type": "array"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "title": "Updated At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "student_ids",
+        "planned_duration_min",
+        "available_materials",
+        "previous_report_ids",
+        "status",
+        "plan",
+        "plan_version",
+        "record_version",
+        "execution",
+        "created_at",
+        "updated_at"
+      ],
+      "title": "Lesson",
+      "type": "object"
+    },
+    "LessonPlan": {
+      "properties": {
+        "activities": {
+          "items": {
+            "$ref": "#/$defs/Activity"
+          },
+          "minItems": 1,
+          "title": "Activities",
+          "type": "array"
+        },
+        "assessment_content": {
+          "default": "",
+          "title": "Assessment Content",
+          "type": "string"
+        },
+        "assessment_criteria": {
+          "default": "",
+          "title": "Assessment Criteria",
+          "type": "string"
+        },
+        "goals": {
+          "default": "",
+          "title": "Goals",
+          "type": "string"
+        },
+        "groups": {
+          "items": {
+            "$ref": "#/$defs/Group"
+          },
+          "title": "Groups",
+          "type": "array"
+        },
+        "references": {
+          "items": {
+            "$ref": "#/$defs/KnowledgeRef"
+          },
+          "title": "References",
+          "type": "array"
+        },
+        "resources": {
+          "items": {
+            "$ref": "#/$defs/TeachingResource"
+          },
+          "title": "Resources",
+          "type": "array"
+        },
+        "student_context": {
+          "default": "",
+          "title": "Student Context",
+          "type": "string"
+        },
+        "student_profile_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Student Profile Ids",
+          "type": "array"
+        },
+        "supports": {
+          "items": {
+            "$ref": "#/$defs/Support"
+          },
+          "title": "Supports",
+          "type": "array"
+        },
+        "teaching_approach": {
+          "default": "",
+          "title": "Teaching Approach",
+          "type": "string"
+        },
+        "teaching_focus": {
+          "default": "",
+          "title": "Teaching Focus",
+          "type": "string"
+        },
+        "teaching_materials": {
+          "default": "",
+          "title": "Teaching Materials",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "groups",
+        "supports",
+        "activities",
+        "resources",
+        "references"
+      ],
+      "title": "LessonPlan",
+      "type": "object"
+    },
+    "Material": {
+      "properties": {
+        "asset_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Asset Id"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "quantity": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Quantity"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "quantity",
+        "asset_id"
+      ],
+      "title": "Material",
+      "type": "object"
+    },
+    "MissingInformation": {
+      "properties": {
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "subject": {
+          "$ref": "#/$defs/Subject"
+        },
+        "task_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Task Id"
+        }
+      },
+      "required": [
+        "subject",
+        "task_id",
+        "field",
+        "description"
+      ],
+      "title": "MissingInformation",
+      "type": "object"
+    },
+    "PreparationAgentRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "brief": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PreparationBrief"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "domain": {
+          "enum": [
+            "academic",
+            "life_community",
+            "communication",
+            "reasoning",
+            "arts",
+            "aac"
+          ],
+          "title": "Domain",
+          "type": "string"
+        },
+        "inputs": {
+          "$ref": "#/$defs/PreparationInputs"
+        },
+        "lesson": {
+          "$ref": "#/$defs/Lesson"
+        },
+        "messages": {
+          "items": {
+            "$ref": "#/$defs/PreparationMessage"
+          },
+          "title": "Messages",
+          "type": "array"
+        },
+        "previous_reports": {
+          "items": {
+            "$ref": "#/$defs/Report"
+          },
+          "title": "Previous Reports",
+          "type": "array"
+        },
+        "protocol_version": {
+          "const": "preparation.v1",
+          "default": "preparation.v1",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "request_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Request Id",
+          "type": "string"
+        },
+        "stage": {
+          "enum": [
+            "chat",
+            "summarize",
+            "generate"
+          ],
+          "title": "Stage",
+          "type": "string"
+        },
+        "students": {
+          "items": {
+            "$ref": "#/$defs/Student"
+          },
+          "title": "Students",
+          "type": "array"
+        },
+        "teaching_references": {
+          "items": {
+            "$ref": "#/$defs/TeachingReference"
+          },
+          "title": "Teaching References",
+          "type": "array"
+        }
+      },
+      "required": [
+        "request_id",
+        "domain",
+        "stage",
+        "lesson",
+        "students",
+        "inputs"
+      ],
+      "title": "PreparationAgentRequest",
+      "type": "object"
+    },
+    "PreparationAgentResponse": {
+      "properties": {
+        "brief": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PreparationBrief"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "domain": {
+          "enum": [
+            "academic",
+            "life_community",
+            "communication",
+            "reasoning",
+            "arts",
+            "aac"
+          ],
+          "title": "Domain",
+          "type": "string"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Error"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "message": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Message"
+        },
+        "plan": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LessonPlan"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "protocol_version": {
+          "const": "preparation.v1",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "request_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Request Id",
+          "type": "string"
+        },
+        "stage": {
+          "enum": [
+            "chat",
+            "summarize",
+            "generate"
+          ],
+          "title": "Stage",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "succeeded",
+            "failed"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "protocol_version",
+        "request_id",
+        "domain",
+        "stage",
+        "status"
+      ],
+      "title": "PreparationAgentResponse",
+      "type": "object"
+    },
+    "PreparationBrief": {
+      "additionalProperties": false,
+      "properties": {
+        "activity": {
+          "default": "",
+          "title": "Activity",
+          "type": "string"
+        },
+        "goals": {
+          "default": "",
+          "title": "Goals",
+          "type": "string"
+        },
+        "observation": {
+          "default": "",
+          "title": "Observation",
+          "type": "string"
+        },
+        "requirements": {
+          "default": "",
+          "title": "Requirements",
+          "type": "string"
+        },
+        "student_context": {
+          "default": "",
+          "title": "Student Context",
+          "type": "string"
+        },
+        "supports": {
+          "default": "",
+          "title": "Supports",
+          "type": "string"
+        },
+        "task_breakdown": {
+          "default": "",
+          "title": "Task Breakdown",
+          "type": "string"
+        },
+        "title": {
+          "default": "",
+          "title": "Title",
+          "type": "string"
+        },
+        "unknowns": {
+          "default": "",
+          "title": "Unknowns",
+          "type": "string"
+        }
+      },
+      "title": "PreparationBrief",
+      "type": "object"
+    },
+    "PreparationInputs": {
+      "additionalProperties": false,
+      "properties": {
+        "arrangement": {
+          "default": "",
+          "title": "Arrangement",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "goals": {
+          "default": "",
+          "title": "Goals",
+          "type": "string"
+        },
+        "methods": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Methods",
+          "type": "array"
+        },
+        "requirements": {
+          "default": "",
+          "title": "Requirements",
+          "type": "string"
+        },
+        "supports": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Supports",
+          "type": "array"
+        },
+        "textbook": {
+          "default": "",
+          "title": "Textbook",
+          "type": "string"
+        }
+      },
+      "title": "PreparationInputs",
+      "type": "object"
+    },
+    "PreparationMessage": {
+      "properties": {
+        "role": {
+          "enum": [
+            "teacher",
+            "agent"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "text"
+      ],
+      "title": "PreparationMessage",
+      "type": "object"
+    },
+    "PreviousPracticeDisplay": {
+      "properties": {
+        "demonstration": {
+          "title": "Demonstration",
+          "type": "string"
+        },
+        "hint_index": {
+          "minimum": 0,
+          "title": "Hint Index",
+          "type": "integer"
+        },
+        "instructions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Instructions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "instructions",
+        "demonstration",
+        "hint_index"
+      ],
+      "title": "PreviousPracticeDisplay",
+      "type": "object"
+    },
+    "Recommendation": {
+      "properties": {
+        "action": {
+          "title": "Action",
+          "type": "string"
+        },
+        "basis": {
+          "title": "Basis",
+          "type": "string"
+        },
+        "knowledge_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Knowledge Refs",
+          "type": "array"
+        },
+        "record_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Record Ids",
+          "type": "array"
+        },
+        "subject": {
+          "$ref": "#/$defs/Subject"
+        },
+        "task_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Task Id"
+        }
+      },
+      "required": [
+        "subject",
+        "task_id",
+        "action",
+        "basis",
+        "record_ids",
+        "knowledge_refs"
+      ],
+      "title": "Recommendation",
+      "type": "object"
+    },
+    "Report": {
+      "properties": {
+        "authoring_mode": {
+          "default": "agent",
+          "enum": [
+            "teacher",
+            "agent"
+          ],
+          "title": "Authoring Mode",
+          "type": "string"
+        },
+        "confirmed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Confirmed At"
+        },
+        "content": {
+          "$ref": "#/$defs/ReportContent"
+        },
+        "generated_at": {
+          "format": "date-time",
+          "title": "Generated At",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "is_stale": {
+          "title": "Is Stale",
+          "type": "boolean"
+        },
+        "lesson_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Lesson Id",
+          "type": "string"
+        },
+        "references": {
+          "items": {
+            "$ref": "#/$defs/KnowledgeRef"
+          },
+          "title": "References",
+          "type": "array"
+        },
+        "revision": {
+          "exclusiveMinimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "source_plan_version": {
+          "minimum": 0,
+          "title": "Source Plan Version",
+          "type": "integer"
+        },
+        "source_record_version": {
+          "minimum": 0,
+          "title": "Source Record Version",
+          "type": "integer"
+        },
+        "statistics": {
+          "items": {
+            "$ref": "#/$defs/StatisticsRow"
+          },
+          "title": "Statistics",
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "confirmed"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "content",
+        "statistics",
+        "references",
+        "id",
+        "lesson_id",
+        "revision",
+        "status",
+        "source_plan_version",
+        "source_record_version",
+        "is_stale",
+        "generated_at",
+        "confirmed_at"
+      ],
+      "title": "Report",
+      "type": "object"
+    },
+    "ReportContent": {
+      "properties": {
+        "activity_summaries": {
+          "items": {
+            "$ref": "#/$defs/ActivitySummary"
+          },
+          "title": "Activity Summaries",
+          "type": "array"
+        },
+        "adjustment_summaries": {
+          "items": {
+            "$ref": "#/$defs/AdjustmentSummary"
+          },
+          "title": "Adjustment Summaries",
+          "type": "array"
+        },
+        "classroom_support": {
+          "default": "",
+          "title": "Classroom Support",
+          "type": "string"
+        },
+        "group_summaries": {
+          "items": {
+            "$ref": "#/$defs/GroupSummary"
+          },
+          "title": "Group Summaries",
+          "type": "array"
+        },
+        "missing_information": {
+          "items": {
+            "$ref": "#/$defs/MissingInformation"
+          },
+          "title": "Missing Information",
+          "type": "array"
+        },
+        "next_steps": {
+          "default": "",
+          "title": "Next Steps",
+          "type": "string"
+        },
+        "overview": {
+          "default": "",
+          "title": "Overview",
+          "type": "string"
+        },
+        "recommendations": {
+          "items": {
+            "$ref": "#/$defs/Recommendation"
+          },
+          "title": "Recommendations",
+          "type": "array"
+        },
+        "student_performance": {
+          "default": "",
+          "title": "Student Performance",
+          "type": "string"
+        },
+        "student_summaries": {
+          "items": {
+            "$ref": "#/$defs/StudentSummary"
+          },
+          "title": "Student Summaries",
+          "type": "array"
+        }
+      },
+      "title": "ReportContent",
+      "type": "object"
+    },
+    "SensitiveInfo": {
+      "properties": {
+        "diagnosis": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Diagnosis"
+        },
+        "disability_category": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Disability Category"
+        }
+      },
+      "title": "SensitiveInfo",
+      "type": "object"
+    },
+    "StatisticsRow": {
+      "properties": {
+        "completed_count": {
+          "minimum": 0,
+          "title": "Completed Count",
+          "type": "integer"
+        },
+        "counts": {
+          "$ref": "#/$defs/Counts"
+        },
+        "known_outcome_count": {
+          "minimum": 0,
+          "title": "Known Outcome Count",
+          "type": "integer"
+        },
+        "record_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Record Ids",
+          "type": "array"
+        },
+        "step_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Step Id"
+        },
+        "subject": {
+          "$ref": "#/$defs/Subject"
+        },
+        "task_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Task Id",
+          "type": "string"
+        },
+        "task_plan_version": {
+          "exclusiveMinimum": 0,
+          "title": "Task Plan Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "subject",
+        "task_id",
+        "step_id",
+        "task_plan_version",
+        "counts",
+        "known_outcome_count",
+        "completed_count",
+        "record_ids"
+      ],
+      "title": "StatisticsRow",
+      "type": "object"
+    },
+    "Step": {
+      "properties": {
+        "completion_criterion": {
+          "title": "Completion Criterion",
+          "type": "string"
+        },
+        "demonstration": {
+          "title": "Demonstration",
+          "type": "string"
+        },
+        "display_blocks": {
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "image": "#/$defs/ImageBlock",
+                "table": "#/$defs/TableBlock",
+                "text": "#/$defs/TextBlock"
+              },
+              "propertyName": "type"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/TextBlock"
+              },
+              {
+                "$ref": "#/$defs/ImageBlock"
+              },
+              {
+                "$ref": "#/$defs/TableBlock"
+              }
+            ]
+          },
+          "title": "Display Blocks",
+          "type": "array"
+        },
+        "expected_response": {
+          "title": "Expected Response",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "instruction": {
+          "title": "Instruction",
+          "type": "string"
+        },
+        "observation_focus": {
+          "title": "Observation Focus",
+          "type": "string"
+        },
+        "order": {
+          "exclusiveMinimum": 0,
+          "title": "Order",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "order",
+        "instruction",
+        "expected_response",
+        "completion_criterion",
+        "observation_focus",
+        "demonstration",
+        "display_blocks"
+      ],
+      "title": "Step",
+      "type": "object"
+    },
+    "Student": {
+      "properties": {
+        "basic_info": {
+          "$ref": "#/$defs/BasicInfo"
+        },
+        "communication_modes": {
+          "items": {
+            "enum": [
+              "speech",
+              "gesture",
+              "aac",
+              "action",
+              "other"
+            ],
+            "type": "string"
+          },
+          "title": "Communication Modes",
+          "type": "array"
+        },
+        "goals": {
+          "items": {
+            "$ref": "#/$defs/Goal"
+          },
+          "title": "Goals",
+          "type": "array"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "interests": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Interests",
+          "type": "array"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "notes": {
+          "title": "Notes",
+          "type": "string"
+        },
+        "observed_abilities": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Observed Abilities",
+          "type": "array"
+        },
+        "revision": {
+          "exclusiveMinimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "sensitive": {
+          "$ref": "#/$defs/SensitiveInfo"
+        },
+        "support_strategies": {
+          "items": {
+            "$ref": "#/$defs/SupportStrategy"
+          },
+          "title": "Support Strategies",
+          "type": "array"
+        },
+        "usual_supports": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Usual Supports",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "communication_modes",
+        "goals",
+        "observed_abilities",
+        "usual_supports",
+        "interests",
+        "notes",
+        "revision"
+      ],
+      "title": "Student",
+      "type": "object"
+    },
+    "StudentSummary": {
+      "properties": {
+        "record_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Record Ids",
+          "type": "array"
+        },
+        "student_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Student Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "student_id",
+        "text",
+        "record_ids"
+      ],
+      "title": "StudentSummary",
+      "type": "object"
+    },
+    "StudentTarget": {
+      "properties": {
+        "accepted_response_modes": {
+          "items": {
+            "enum": [
+              "speech",
+              "gesture",
+              "aac",
+              "action",
+              "other"
+            ],
+            "type": "string"
+          },
+          "title": "Accepted Response Modes",
+          "type": "array"
+        },
+        "adaptation_note": {
+          "title": "Adaptation Note",
+          "type": "string"
+        },
+        "completion_criterion": {
+          "title": "Completion Criterion",
+          "type": "string"
+        },
+        "goal_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Goal Ids",
+          "type": "array"
+        },
+        "routine_support_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Routine Support Ids",
+          "type": "array"
+        },
+        "student_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Student Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "student_id",
+        "goal_ids",
+        "completion_criterion",
+        "accepted_response_modes",
+        "routine_support_ids",
+        "adaptation_note"
+      ],
+      "title": "StudentTarget",
+      "type": "object"
+    },
+    "Subject": {
+      "properties": {
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "student",
+            "group",
+            "class"
+          ],
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "id"
+      ],
+      "title": "Subject",
+      "type": "object"
+    },
+    "Support": {
+      "properties": {
+        "asset_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Asset Id"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "visual_steps",
+            "visual_schedule",
+            "position_marker",
+            "communication_board",
+            "other"
+          ],
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "description",
+        "asset_id"
+      ],
+      "title": "Support",
+      "type": "object"
+    },
+    "SupportStrategy": {
+      "properties": {
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "trigger": {
+          "default": "",
+          "title": "Trigger",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "description"
+      ],
+      "title": "SupportStrategy",
+      "type": "object"
+    },
+    "TableBlock": {
+      "properties": {
+        "headers": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Headers",
+          "type": "array"
+        },
+        "rows": {
+          "items": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "title": "Rows",
+          "type": "array"
+        },
+        "type": {
+          "const": "table",
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "headers",
+        "rows"
+      ],
+      "title": "TableBlock",
+      "type": "object"
+    },
+    "Task": {
+      "properties": {
+        "feedback_guidance": {
+          "title": "Feedback Guidance",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "knowledge_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Knowledge Refs",
+          "type": "array"
+        },
+        "material_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Material Ids",
+          "type": "array"
+        },
+        "objective": {
+          "title": "Objective",
+          "type": "string"
+        },
+        "participant_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Participant Ids",
+          "type": "array"
+        },
+        "planned_opportunities": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Planned Opportunities"
+        },
+        "practice_format": {
+          "enum": [
+            "discrete_trial",
+            "task_analysis",
+            "naturalistic"
+          ],
+          "title": "Practice Format",
+          "type": "string"
+        },
+        "recording_unit": {
+          "enum": [
+            "task",
+            "step"
+          ],
+          "title": "Recording Unit",
+          "type": "string"
+        },
+        "steps": {
+          "items": {
+            "$ref": "#/$defs/Step"
+          },
+          "minItems": 1,
+          "title": "Steps",
+          "type": "array"
+        },
+        "student_targets": {
+          "items": {
+            "$ref": "#/$defs/StudentTarget"
+          },
+          "title": "Student Targets",
+          "type": "array"
+        },
+        "teacher_preparation": {
+          "title": "Teacher Preparation",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "participant_ids",
+        "objective",
+        "student_targets",
+        "practice_format",
+        "material_ids",
+        "teacher_preparation",
+        "feedback_guidance",
+        "recording_unit",
+        "planned_opportunities",
+        "steps",
+        "knowledge_refs"
+      ],
+      "title": "Task",
+      "type": "object"
+    },
+    "TaskState": {
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "active",
+            "done",
+            "skipped"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "task_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Task Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "task_id",
+        "status"
+      ],
+      "title": "TaskState",
+      "type": "object"
+    },
+    "TeachingReference": {
+      "additionalProperties": false,
+      "properties": {
+        "ability": {
+          "title": "Ability",
+          "type": "string"
+        },
+        "ability_groups": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Ability Groups",
+          "type": "array"
+        },
+        "excerpt": {
+          "title": "Excerpt",
+          "type": "string"
+        },
+        "match_type": {
+          "default": "direct",
+          "enum": [
+            "direct",
+            "group"
+          ],
+          "title": "Match Type",
+          "type": "string"
+        },
+        "methods": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Methods",
+          "type": "array"
+        },
+        "source": {
+          "$ref": "#/$defs/KnowledgeRef"
+        }
+      },
+      "required": [
+        "ability",
+        "excerpt",
+        "source"
+      ],
+      "title": "TeachingReference",
+      "type": "object"
+    },
+    "TeachingResource": {
+      "properties": {
+        "audience": {
+          "anyOf": [
+            {
+              "enum": [
+                "teacher",
+                "student"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Audience"
+        },
+        "blocks": {
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "image": "#/$defs/ImageBlock",
+                "table": "#/$defs/TableBlock",
+                "text": "#/$defs/TextBlock"
+              },
+              "propertyName": "type"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/TextBlock"
+              },
+              {
+                "$ref": "#/$defs/ImageBlock"
+              },
+              {
+                "$ref": "#/$defs/TableBlock"
+              }
+            ]
+          },
+          "title": "Blocks",
+          "type": "array"
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "needs_update": {
+          "default": false,
+          "title": "Needs Update",
+          "type": "boolean"
+        },
+        "scope": {
+          "default": "task",
+          "enum": [
+            "lesson",
+            "task"
+          ],
+          "title": "Scope",
+          "type": "string"
+        },
+        "task_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Task Ids",
+          "type": "array"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "execution_sheet",
+            "worksheet",
+            "activity_steps",
+            "record_sheet"
+          ],
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "type",
+        "task_ids",
+        "blocks"
+      ],
+      "title": "TeachingResource",
+      "type": "object"
+    },
+    "TextBlock": {
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "type": {
+          "const": "text",
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "text"
+      ],
+      "title": "TextBlock",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "request": {
+      "$ref": "#/$defs/PreparationAgentRequest"
+    },
+    "response": {
+      "$ref": "#/$defs/PreparationAgentResponse"
+    }
+  },
+  "required": [
+    "request",
+    "response"
+  ],
+  "title": "PreparationProtocol",
+  "type": "object"
+}

@@ -1,0 +1,12 @@
+{
+  "contract_version": "1.0",
+  "request_id": "50000000-0000-4000-8000-000000000001",
+  "status": "failed",
+  "questions": [],
+  "result": null,
+  "error": {
+    "code": "MOCK_FAILURE",
+    "message": "项目可控失败样例",
+    "fields": []
+  }
+}

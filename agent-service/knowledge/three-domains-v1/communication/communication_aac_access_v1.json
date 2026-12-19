@@ -1,0 +1,28 @@
+{
+  "id": "communication_aac_access_v1",
+  "title": "按活动需要配置 AAC 与自然回应",
+  "category": "task_design",
+  "target_skills": [
+    "AAC",
+    "求助",
+    "暂停"
+  ],
+  "prerequisites": [
+    "教师要求 AAC，或学生已有 AAC 方式且任务需要。"
+  ],
+  "content_md": "## 适用条件\n教师要求 AAC，或学生已有 AAC 方式且任务需要。\n\n## 教学操作\n沿用既有词项和位置；只补充本活动必要的请求、拒绝、求助、继续、结束表达。教师示范后等待，确认意图并回应。\n\n## 个别化支持\n摆放、访问方式和词项数量依据已知资料；未知则待教师确认，不声称完成设备适配。\n\n## 观察与完成条件\n常规 AAC 支持不自动记为追加成人提示；针对答案的提示另记。\n\n## 学生材料联动\n独立学生 AAC worksheet 每词一格，另提供教师指导；无合法图片时明确是文字标签版。\n\n## 常见误用与边界\n不强制身体操控指认，不把开口说话或眼神接触作为获得支持的条件。\n\n## 来源与审核\n本项目自编教学设计草稿，不是外部研究结论，未经专业审核。供教师依据学生实际核对，不构成学生已掌握能力、实际观察数据或疗效承诺。",
+  "related_ids": [],
+  "sources": [
+    {
+      "knowledge_id": "communication_aac_access_v1",
+      "title": "按活动需要配置 AAC 与自然回应",
+      "source_title": "本项目自编教学知识草稿",
+      "source_url": null,
+      "source_locator": "agent-service/knowledge/three-domains-v1/communication/communication_aac_access_v1.json#content_md",
+      "source_kind": "project_example",
+      "review_status": "draft"
+    }
+  ],
+  "review_status": "draft",
+  "version": "1.0"
+}

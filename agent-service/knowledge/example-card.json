@@ -1,0 +1,12 @@
+{
+  "id":"example_material_organization",
+  "title":"材料归位任务示例",
+  "category":"task_design",
+  "target_skills":["材料选择与归位"],
+  "prerequisites":["教师先核对学生目标、材料及可接受反应方式"],
+  "content_md":"项目自编开发样例：教师明确归位位置；先选择一种已有材料，再将其放回指定位置。逐步观察完成情况与追加成人提示。样例用于验证数据结构，教学适用性待教师核对。",
+  "related_ids":[],
+  "sources":[{"knowledge_id":"example_material_organization","title":"材料归位任务示例","source_title":"本项目自编示例","source_url":null,"source_locator":"agent-service/knowledge/example-card.json content_md","source_kind":"project_example","review_status":"draft"}],
+  "review_status":"draft",
+  "version":"1.0"
+}

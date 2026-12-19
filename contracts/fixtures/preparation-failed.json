@@ -1,0 +1,12 @@
+{
+  "protocol_version": "preparation.v1",
+  "request_id": "50000000-0000-4000-8000-000000000001",
+  "domain": "life_community",
+  "stage": "generate",
+  "status": "failed",
+  "error": {
+    "code": "EXAMPLE_FAILURE",
+    "message": "示例错误，请根据实际情况处理。",
+    "fields": []
+  }
+}

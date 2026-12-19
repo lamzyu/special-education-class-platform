@@ -1,0 +1,28 @@
+{
+  "id": "life_community_community_safety_v1",
+  "title": "社区出行的条件核对与校内替代",
+  "category": "task_design",
+  "target_skills": [
+    "出行安全",
+    "识别求助对象",
+    "暂停"
+  ],
+  "prerequisites": [
+    "先确认场景为校内模拟或真实外出；真实外出需明确学校安排、成人陪同及无障碍条件。"
+  ],
+  "content_md": "## 适用条件\n先确认场景为校内模拟或真实外出；真实外出需明确学校安排、成人陪同及无障碍条件。\n\n## 教学操作\n安排识别约定等候点、与指定成人同行、遇不确定情况停下并求助；条件不明时 chat 追问、摘要记 unknowns。generate 中若必须真实外出而关键条件缺失则 failed；可在 brief 允许下转校内模拟。\n\n## 个别化支持\n依据实际移动、感官与沟通支持设计，不根据标签认定可独行。\n\n## 观察与完成条件\n观察在约定支持下的停下、等待、求助，不将识别标志等同于独立过街。\n\n## 学生材料联动\n学生安全检查表列同行、停下、找指定成人、求助；不虚构地图、公交班次或联系电话。\n\n## 常见误用与边界\n不能安排学生独立横穿道路、走失演练或接触陌生人测试；成人监督不作为必须撤除的提示。\n\n## 来源与审核\n本项目自编教学设计草稿，不是外部研究结论，未经专业审核。供教师依据学生实际核对，不构成学生已掌握能力、实际观察数据或疗效承诺。",
+  "related_ids": [],
+  "sources": [
+    {
+      "knowledge_id": "life_community_community_safety_v1",
+      "title": "社区出行的条件核对与校内替代",
+      "source_title": "本项目自编教学知识草稿",
+      "source_url": null,
+      "source_locator": "agent-service/knowledge/three-domains-v1/life_community/life_community_community_safety_v1.json#content_md",
+      "source_kind": "project_example",
+      "review_status": "draft"
+    }
+  ],
+  "review_status": "draft",
+  "version": "1.0"
+}

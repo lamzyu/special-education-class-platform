@@ -1,0 +1,323 @@
+{
+  "$defs": {
+    "Counts": {
+      "properties": {
+        "completed_unknown_prompt": {
+          "minimum": 0,
+          "title": "Completed Unknown Prompt",
+          "type": "integer"
+        },
+        "independent": {
+          "minimum": 0,
+          "title": "Independent",
+          "type": "integer"
+        },
+        "not_completed": {
+          "minimum": 0,
+          "title": "Not Completed",
+          "type": "integer"
+        },
+        "not_observed": {
+          "minimum": 0,
+          "title": "Not Observed",
+          "type": "integer"
+        },
+        "not_run": {
+          "minimum": 0,
+          "title": "Not Run",
+          "type": "integer"
+        },
+        "prompted": {
+          "minimum": 0,
+          "title": "Prompted",
+          "type": "integer"
+        },
+        "unknown": {
+          "minimum": 0,
+          "title": "Unknown",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "independent",
+        "prompted",
+        "completed_unknown_prompt",
+        "not_completed",
+        "not_observed",
+        "not_run",
+        "unknown"
+      ],
+      "title": "Counts",
+      "type": "object"
+    },
+    "Record": {
+      "properties": {
+        "activity_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Activity Id"
+        },
+        "client_record_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Client Record Id",
+          "type": "string"
+        },
+        "counts": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Counts"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "is_void": {
+          "title": "Is Void",
+          "type": "boolean"
+        },
+        "kind": {
+          "enum": [
+            "observation",
+            "note"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "lesson_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Lesson Id",
+          "type": "string"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        },
+        "observed_at": {
+          "format": "date-time",
+          "title": "Observed At",
+          "type": "string"
+        },
+        "prompt_types": {
+          "items": {
+            "enum": [
+              "verbal",
+              "gestural",
+              "model",
+              "physical",
+              "other"
+            ],
+            "type": "string"
+          },
+          "title": "Prompt Types",
+          "type": "array"
+        },
+        "revision": {
+          "exclusiveMinimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "routine_support_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Routine Support Ids",
+          "type": "array"
+        },
+        "step_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Step Id"
+        },
+        "subject": {
+          "$ref": "#/$defs/Subject"
+        },
+        "task_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Task Id"
+        },
+        "task_plan_version": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Task Plan Version"
+        }
+      },
+      "required": [
+        "id",
+        "lesson_id",
+        "client_record_id",
+        "kind",
+        "subject",
+        "activity_id",
+        "task_id",
+        "step_id",
+        "task_plan_version",
+        "counts",
+        "routine_support_ids",
+        "prompt_types",
+        "note",
+        "observed_at",
+        "revision",
+        "is_void"
+      ],
+      "title": "Record",
+      "type": "object"
+    },
+    "StatisticsInput": {
+      "additionalProperties": false,
+      "properties": {
+        "records": {
+          "items": {
+            "$ref": "#/$defs/Record"
+          },
+          "title": "Records",
+          "type": "array"
+        }
+      },
+      "required": [
+        "records"
+      ],
+      "title": "StatisticsInput",
+      "type": "object"
+    },
+    "StatisticsRow": {
+      "properties": {
+        "completed_count": {
+          "minimum": 0,
+          "title": "Completed Count",
+          "type": "integer"
+        },
+        "counts": {
+          "$ref": "#/$defs/Counts"
+        },
+        "known_outcome_count": {
+          "minimum": 0,
+          "title": "Known Outcome Count",
+          "type": "integer"
+        },
+        "record_ids": {
+          "items": {
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "type": "string"
+          },
+          "title": "Record Ids",
+          "type": "array"
+        },
+        "step_id": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Step Id"
+        },
+        "subject": {
+          "$ref": "#/$defs/Subject"
+        },
+        "task_id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Task Id",
+          "type": "string"
+        },
+        "task_plan_version": {
+          "exclusiveMinimum": 0,
+          "title": "Task Plan Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "subject",
+        "task_id",
+        "step_id",
+        "task_plan_version",
+        "counts",
+        "known_outcome_count",
+        "completed_count",
+        "record_ids"
+      ],
+      "title": "StatisticsRow",
+      "type": "object"
+    },
+    "Subject": {
+      "properties": {
+        "id": {
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "student",
+            "group",
+            "class"
+          ],
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "id"
+      ],
+      "title": "Subject",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "request": {
+      "$ref": "#/$defs/StatisticsInput"
+    },
+    "response": {
+      "items": {
+        "$ref": "#/$defs/StatisticsRow"
+      },
+      "title": "Response",
+      "type": "array"
+    }
+  },
+  "required": [
+    "request",
+    "response"
+  ],
+  "title": "TeachingProtocol",
+  "type": "object"
+}

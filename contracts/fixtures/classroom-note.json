@@ -1,0 +1,17 @@
+{
+  "client_record_id": "27c754db-9105-4c6a-aee2-594bdd1e7040",
+  "kind": "note",
+  "subject": {
+    "type": "class",
+    "id": "30000000-0000-4000-8000-000000000001"
+  },
+  "activity_id": "e12fcd72-e173-52fb-927f-09fffe3c1f08",
+  "task_id": "35ef54da-e34d-56ed-9152-dc7d6c570a21",
+  "step_id": "1325a0e8-a787-5396-aece-ed6e2b4a4015",
+  "task_plan_version": 1,
+  "counts": null,
+  "routine_support_ids": [],
+  "prompt_types": [],
+  "note": "手势提示后将材料归位。",
+  "observed_at": "2026-10-25T10:00:00+08:00"
+}

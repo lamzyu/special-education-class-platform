@@ -1,0 +1,17 @@
+{
+  "client_request_id": "62ba4554-af64-4bf6-9b1f-f8b29ee8c7d6",
+  "expected_plan_version": 1,
+  "expected_record_version": 3,
+  "content": {
+    "overview": "教师填写的课堂概览，基于本次实际记录。",
+    "activity_summaries": [],
+    "student_summaries": [],
+    "group_summaries": [],
+    "adjustment_summaries": [],
+    "recommendations": [],
+    "missing_information": [],
+    "student_performance": "学生能在提示下参与整理。",
+    "classroom_support": "教师将指令分步呈现。",
+    "next_steps": "下节课先让学生尝试独立检查。"
+  }
+}

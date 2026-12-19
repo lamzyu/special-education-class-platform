@@ -1,0 +1,28 @@
+{
+  "id": "life_community_daily_routine_v1",
+  "title": "日常整理中的任务分析与检查",
+  "category": "task_design",
+  "target_skills": [
+    "自我照顾",
+    "材料整理",
+    "执行顺序"
+  ],
+  "prerequisites": [
+    "教师确认本课日常任务、可用物品、操作范围与学生当前支持。"
+  ],
+  "content_md": "## 适用条件\n教师确认本课日常任务、可用物品、操作范围与学生当前支持。\n\n## 教学操作\n围绕拿取、辨认位置、放回、检查组织完整任务；先示范，按实际需要提示；保留常规位置标记，逐渐减少针对答案的额外提示。\n\n## 个别化支持\n采用学生可用的动作、指认或沟通支持；先做再做、位置标记与一步短指令按资料选择。\n\n## 观察与完成条件\n以在约定支持下完成具体归位及检查为标准，不只评价听话或速度；追加提示另记。\n\n## 学生材料联动\n学生步骤单与检查清单含实际物品及位置；需新增物品写 teacher_preparation，不伪造 material_ids。\n\n## 常见误用与边界\n不把所有生活课都写成归位；根据教师主题可换成卫生、自理或课堂常规。\n\n## 来源与审核\n本项目自编教学设计草稿，不是外部研究结论，未经专业审核。供教师依据学生实际核对，不构成学生已掌握能力、实际观察数据或疗效承诺。",
+  "related_ids": [],
+  "sources": [
+    {
+      "knowledge_id": "life_community_daily_routine_v1",
+      "title": "日常整理中的任务分析与检查",
+      "source_title": "本项目自编教学知识草稿",
+      "source_url": null,
+      "source_locator": "agent-service/knowledge/three-domains-v1/life_community/life_community_daily_routine_v1.json#content_md",
+      "source_kind": "project_example",
+      "review_status": "draft"
+    }
+  ],
+  "review_status": "draft",
+  "version": "1.0"
+}

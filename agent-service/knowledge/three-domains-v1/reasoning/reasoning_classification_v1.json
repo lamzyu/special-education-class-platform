@@ -1,0 +1,27 @@
+{
+  "id": "reasoning_classification_v1",
+  "title": "按明确属性分类",
+  "category": "task_design",
+  "target_skills": [
+    "分类",
+    "同异辨别"
+  ],
+  "prerequisites": [
+    "明确本课分类属性，学生可辨认材料或已有表征。"
+  ],
+  "content_md": "## 适用条件\n明确本课分类属性，学生可辨认材料或已有表征。\n\n## 教学操作\n一次给出一个分类规则，示范一项后提供非同位置的练习；形状任务呈现可识别形状，不凭物品名称猜形状。\n\n## 个别化支持\n可摆放、指认或 AAC 作答，避免把语言困难当作逻辑失败。\n\n## 观察与完成条件\n按指定属性评价正确性，其他有理规则另记，不混入当前分母。\n\n## 学生材料联动\n学生页列真实项目和分类栏，教师页按题号给答案与依据。\n\n## 常见误用与边界\n不能将形状规则套到所有逻辑课；主观选择不使用唯一答案。\n\n## 来源与审核\n本项目自编教学设计草稿，不是外部研究结论，未经专业审核。供教师依据学生实际核对，不构成学生已掌握能力、实际观察数据或疗效承诺。",
+  "related_ids": [],
+  "sources": [
+    {
+      "knowledge_id": "reasoning_classification_v1",
+      "title": "按明确属性分类",
+      "source_title": "本项目自编教学知识草稿",
+      "source_url": null,
+      "source_locator": "agent-service/knowledge/three-domains-v1/reasoning/reasoning_classification_v1.json#content_md",
+      "source_kind": "project_example",
+      "review_status": "draft"
+    }
+  ],
+  "review_status": "draft",
+  "version": "1.0"
+}

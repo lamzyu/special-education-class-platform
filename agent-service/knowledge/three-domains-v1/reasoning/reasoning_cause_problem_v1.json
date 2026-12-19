@@ -1,0 +1,28 @@
+{
+  "id": "reasoning_cause_problem_v1",
+  "title": "简单因果与生活问题解决",
+  "category": "task_design",
+  "target_skills": [
+    "因果",
+    "条件判断",
+    "问题解决"
+  ],
+  "prerequisites": [
+    "题目情境和约束足以支持判断，且无需危险真实操作。"
+  ],
+  "content_md": "## 适用条件\n题目情境和约束足以支持判断，且无需危险真实操作。\n\n## 教学操作\n给出具体情境、可行选项和必要条件，让学生选择方案；教师说明方案为什么符合条件，开放题允许多个成立答案。\n\n## 个别化支持\n接受指认、动作或 AAC 选择，不要求口语解释作为唯一判断凭据。\n\n## 观察与完成条件\n记录方案是否符合给定条件及支持程度；不把偶然结果断定为因果规律。\n\n## 学生材料联动\n提供情境卡与选项，教师页列可接受方案和理由。\n\n## 常见误用与边界\n不得用真实危险、故意失败或儿童独立外出验证推断。\n\n## 来源与审核\n本项目自编教学设计草稿，不是外部研究结论，未经专业审核。供教师依据学生实际核对，不构成学生已掌握能力、实际观察数据或疗效承诺。",
+  "related_ids": [],
+  "sources": [
+    {
+      "knowledge_id": "reasoning_cause_problem_v1",
+      "title": "简单因果与生活问题解决",
+      "source_title": "本项目自编教学知识草稿",
+      "source_url": null,
+      "source_locator": "agent-service/knowledge/three-domains-v1/reasoning/reasoning_cause_problem_v1.json#content_md",
+      "source_kind": "project_example",
+      "review_status": "draft"
+    }
+  ],
+  "review_status": "draft",
+  "version": "1.0"
+}

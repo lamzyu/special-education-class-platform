@@ -1,0 +1,17 @@
+{
+  "protocol_version": "preparation.v1",
+  "request_id": "50000000-0000-4000-8000-000000000001",
+  "domain": "life_community",
+  "stage": "summarize",
+  "status": "succeeded",
+  "brief": {
+    "title": "材料整理",
+    "student_context": "以教师提供的信息为准",
+    "goals": "在提示逐步减少后完成材料归位",
+    "task_breakdown": "选择材料、找到位置、放回、检查",
+    "activity": "课堂整理情境",
+    "supports": "先示范，再按需要提供并逐渐减少提示",
+    "observation": "记录独立完成情况并观察迁移",
+    "unknowns": "起始能力需教师确认"
+  }
+}

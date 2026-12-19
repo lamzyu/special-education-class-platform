@@ -1,0 +1,553 @@
+{
+  "nodes": [
+    {
+      "id": "aided-language-modeling",
+      "label": "辅助语言示范",
+      "type": "沟通与语言",
+      "summary": "沟通伙伴在自然交流时配合口语指向或使用沟通符号，为学习者示范表达。",
+      "detail": "辅助语言示范属于 AAC 教学中的输入策略：交流伙伴在真实互动中使用学习者可访问的符号，同时说出相应的话，提供理解和表达的示范。应让沟通方式、符号和词汇适合个人，不要求每次示范后立即模仿。",
+      "points": ["在真实选择、请求或分享时示范与情境相关的符号", "允许使用手势、表情、口语或 AAC 等多种方式回应", "保留回应时间，观察学习者是否理解和愿意参与", "与家庭及言语语言专业人员共同调整词汇和操作方式"],
+      "audience": "使用或考虑使用 AAC 的学习者及其沟通伙伴",
+      "source_url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/",
+      "source_title": "ASHA：辅助与替代沟通实践指南",
+      "source_locator": "Treatment Approaches：Augmented input；原文说明策略，不规定统一训练时长。",
+      "review_status": "draft"
+    },
+    {
+      "id": "aac-core-vocabulary",
+      "label": "AAC 核心词汇",
+      "type": "沟通与语言",
+      "summary": "为 AAC 使用者提供可在多种情境中组合使用的常用词汇，并加入个人需要的词。",
+      "detail": "核心词汇教学关注跨情境使用较多的词，同时考虑学习者及其沟通伙伴提供的个性化词汇。词汇布局与访问方式应依据个人能力持续调整，让学习者可以请求、拒绝、提问和分享，而不仅是回答问题。",
+      "points": ["结合学生本人、家人和教师的意见选择词汇", "在多种日常活动中示范和使用词语", "按需要调整符号、词汇布局与访问方式", "尊重拒绝、提问及其他自主沟通意图"],
+      "audience": "使用 AAC 进行理解或表达的学习者",
+      "source_url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/",
+      "source_title": "ASHA：辅助与替代沟通实践指南",
+      "source_locator": "Treatment Approaches：Core Vocabulary Approach。",
+      "review_status": "draft"
+    },
+    {
+      "id": "functional-behavior-assessment",
+      "label": "功能性行为评估",
+      "type": "行为与发展",
+      "summary": "通过多来源观察，了解某种行为出现的情境及可能维持因素，为支持方案提供依据。",
+      "detail": "功能性行为评估可以结合访谈、直接观察及其他合适的信息，记录行为发生前的情境、可观察行为和随后发生的事件。记录有助提出假设，但单次观察不能证明行为原因；应由有资质的人员结合学习者需求制定支持。",
+      "points": ["具体描述可观察事件，避免直接推断动机", "记录行为前后的环境、互动和相关事件", "跨时间与情境收集资料，结合学生及照顾者观点", "与专业人员共同核对假设，优先提供沟通与环境支持"],
+      "audience": "需要了解行为与环境关系的教师及支持团队",
+      "source_url": "https://afirm.fpg.unc.edu/sites/afirm.fpg.unc.edu/files/imce/resources/AFIRM%20FBA%20Brief%20Packet%20%28Updated%202022%29.pdf",
+      "source_title": "AFIRM：功能性行为评估资料包",
+      "source_locator": "2022 更新版，A-B-C Data Collection 表及实施资料。",
+      "review_status": "draft"
+    },
+    {
+      "id": "naturalistic-intervention",
+      "label": "自然情境教学",
+      "type": "教学策略",
+      "summary": "把学习机会融入游戏、日常流程与真实活动，结合学习者的兴趣和参与需要。",
+      "detail": "自然情境教学在学习者参加的日常活动中安排有意义的互动和练习机会。教师依据学生兴趣、现有能力与情境调整支持，并观察学生的自发行动与回应；具体活动应与家庭和团队共同选择。",
+      "points": ["从学生愿意参与的活动和兴趣出发", "在真实流程中安排表达、选择或操作机会", "回应学生的主动行为并提供与活动相关的反馈", "记录参与和支持情况，按需要调整环境"],
+      "audience": "在日常活动、游戏或课堂中需要个别化支持的学习者",
+      "source_url": "https://afirm.fpg.unc.edu/sites/afirm.fpg.unc.edu/files/imce/resources/DEC%20Recommended%20Practices%20for%20NI.pdf",
+      "source_title": "AFIRM：幼儿自然情境教学与推荐实践",
+      "source_locator": "Recommended Practice: Instruction、Interaction；资料聚焦幼儿与早期干预。",
+      "review_status": "draft"
+    },
+    {
+      "id": "prompting-support",
+      "label": "提示与逐步撤除",
+      "type": "教学策略",
+      "summary": "按学习者需要提供手势、视觉或示范等支持，并观察何时可以减少提示。",
+      "detail": "提示是帮助学习者尝试目标技能的支持，可使用不同方式。教师应根据目标和学习者反应选择提示策略，分别记录独立回应和提示后的回应，并以观察结果调整支持，避免固定套用某一种提示顺序。",
+      "points": ["先明确可观察的技能和适用情境", "选择适合学习者的提示方式并留出回应时间", "分别记录独立回应、提示后回应和未回应", "根据观察调整提示，并有计划地减少不再需要的支持"],
+      "audience": "需要获得或练习具体技能的学习者",
+      "source_url": "https://afirm.fpg.unc.edu/sites/afirm.fpg.unc.edu/files/imce/resources/PP%20Step-by-Step.pdf",
+      "source_title": "AFIRM：提示策略实施步骤",
+      "source_locator": "Prompting Step-by-Step，Step 3：Monitoring PP。",
+      "review_status": "draft"
+    },
+    {
+      "id": "aba",
+      "label": "应用行为分析（ABA）",
+      "type": "行为与发展",
+      "summary": "以行为原理为基础的干预体系，通过前因—行为—后果分析建立技能、减少问题行为，是研究最充分的孤独症干预方法之一。",
+      "detail": "应用行为分析（Applied Behavior Analysis, ABA）建立在操作性条件作用原理之上：可观察、可测量的行为可以通过环境安排与强化得到塑造。早期高强度干预（EIBI）研究可追溯到 Lovaas（1987），报告部分幼儿在接受每周约 40 小时干预后认知与语言显著进步；此后的多数研究与系统综述支持 ABA 在认知、语言、社会沟通和适应行为上的整体改善，但效果存在个体差异，并非所有儿童同等获益。NCAEP 2020 循证实践报告将强化、提示、任务分析、功能性沟通训练等多项聚焦实践纳入 ABA 范畴。",
+      "points": [
+        "先做功能性行为评估，明确行为的功能（获取还是逃避）再设计干预",
+        "目标拆小、可测量，用数据驱动调整",
+        "技能要自然泛化到生活情境，不只停留在桌面回合",
+        "与家长、其他教师保持实施方式一致"
+      ],
+      "audience": "学龄前至学龄期，适用范围广",
+      "source_url": "https://autismpdc.fpg.unc.edu/ebps/",
+      "source_title": "NCAEP 循证实践报告（Steinbrenner et al., 2020）",
+      "source_locator": "Evidence-Based Practices for Children, Youth, and Young Adults with Autism",
+      "review_status": "draft"
+    },
+    {
+      "id": "dtt",
+      "label": "回合式教学（DTT）",
+      "type": "行为与发展",
+      "summary": "把技能拆成最小单元，以“指令—反应—反馈”的短回合反复练习，是 ABA 中最早结构化、可测量的一种教学形式。",
+      "detail": "回合式教学（Discrete Trial Training, DTT）将一个完整技能分解为若干可教的“回合”：教师给出清晰指令（前因），儿童作出反应（行为），随后立即给予强化或纠错（后果），回合之间短暂间隔。优点在于结构清晰、数据记录方便，适合教授可分解的学业与自理技能；局限是技能容易“桌面化”，在自然情境中不易泛化。研究提示在语言习得与泛化上，DTT 常不如自然情境干预（Delprato, 2001），实践中多与自然环境教学结合。",
+      "points": [
+        "指令简短一致，避免重复唠叨",
+        "反应后立即反馈，正确及时强化",
+        "纠错使用从多到少的提示层级",
+        "提前计划泛化步骤：换人、换地、换材料"
+      ],
+      "audience": "适用于认知与学业技能的初学阶段",
+      "source_url": "https://afirm.fpg.unc.edu/discrete-trial-training",
+      "source_title": "AFIRM 循证实践模块：DTT",
+      "source_locator": "Autism Focused Intervention Resources & Modules, FPG, UNC",
+      "review_status": "draft"
+    },
+    {
+      "id": "prt",
+      "label": "关键反应训练（PRT）",
+      "type": "行为与发展",
+      "summary": "在自然情境中围绕“动机”等关键领域教学，由孩子发起活动，关键目标改善后可带动多方面发展。",
+      "detail": "关键反应训练（Pivotal Response Treatment, PRT）由 Koegel 夫妇发展，属于自然发展行为干预。它不逐个技能地教，而是针对“关键领域”：动机、对多重线索的反应、自我发起与自我管理。通过让孩子选择活动、自然强化（强化与行为直接相关）、强化尝试（不要求一次完美）等策略提升学习动机。研究支持其在语言、社会互动上的短期成效与一定泛化效果；家长经培训后可在家实施，并报告更低压力与更高投入感。",
+      "points": [
+        "让孩子选活动、轮流主导",
+        "强化“尝试”，不苛求一次到位",
+        "把学习嵌入玩耍与日常",
+        "家长学会策略后在家庭中延续"
+      ],
+      "audience": "学龄前与低年级儿童，尤适语言与社交动机不足者",
+      "source_url": "https://education.ucsb.edu/research/koegel-autism-center",
+      "source_title": "Koegel & Koegel (2006)《Pivotal Response Treatments for Autism》",
+      "source_locator": "UCSB Koegel Autism Center",
+      "review_status": "draft"
+    },
+    {
+      "id": "ndbi",
+      "label": "自然发展行为干预（NDBI）",
+      "type": "行为与发展",
+      "summary": "融合 ABA 行为技术与儿童发展科学、在自然活动中教整体发展目标的干预方法总称，ESDM、PRT、JASPER 等都属于它。",
+      "detail": "自然发展行为干预（Naturalistic Developmental Behavioral Interventions, NDBI）由 Schreibman 等（2015）提出，用于概括一类结合行为原理与发展理论、在自然情境中实施的早期干预。其共同要素：目标涵盖整体发展领域；教学嵌入自然的社会活动；采用示范、塑造、提示等行为技术；由儿童兴趣引导、强化与行为自然相关。《心理科学进展》2023 年综述指出 NDBI 在社交、语言、认知及儿童主动性上的优势，并讨论了国内推广中的人才培养与本土化挑战。",
+      "points": [
+        "目标不是一个技能，而是发展领域的整体",
+        "跟随孩子兴趣而不是课程表",
+        "自然强化：行为带来的后果本身就是奖励",
+        "成人是伙伴而不是指挥者"
+      ],
+      "audience": "早期干预（多为 0–6 岁）",
+      "source_url": "https://www.sciengine.com/APS2/doi/10.3724/SP.J.1042.2023.02350",
+      "source_title": "肖石花、李晶 (2023)《心理科学进展》NDBI 综述；Schreibman et al. (2015) JADD",
+      "source_locator": "《自然发展行为干预在孤独症早期干预中的应用》",
+      "review_status": "draft"
+    },
+    {
+      "id": "esdm",
+      "label": "早期丹佛模式（ESDM）",
+      "type": "综合干预模式",
+      "summary": "面向 1–3 岁幼儿的综合早期干预，在游戏和日常活动中把 ABA 技术与发展性目标结合，有随机对照试验支持。",
+      "detail": "早期丹佛模式（Early Start Denver Model, ESDM）由 Rogers 与 Dawson 发展，整合 ABA 教学技术与关系本位的发展性实践，通过游戏、歌曲、日常照料活动教授沟通、社交、模仿、游戏、认知与精细动作。Dawson 等（2010）的随机对照试验显示，接受每周约 20 小时 ESDM 的幼儿在智商、语言和适应行为上优于常规社区干预组。中国专家共识对 3 岁以下孤独症幼儿给予“强烈推荐”。",
+      "points": [
+        "课程表由评估清单导出，逐月更新目标",
+        "教学融入游戏与日常作息",
+        "家长是被培训的共同实施者",
+        "记录每个目标的数据以调整教学"
+      ],
+      "audience": "1–3 岁幼儿（可延至学龄前）",
+      "source_url": "https://www.esdm.co/",
+      "source_title": "Rogers & Dawson (2010)；Dawson et al. (2010) Pediatrics",
+      "source_locator": "Early Start Denver Model for Young Children with Autism",
+      "review_status": "draft"
+    },
+    {
+      "id": "teacch",
+      "label": "TEACCH 结构化教学",
+      "type": "综合干预模式",
+      "summary": "利用孤独症人士的视觉优势，把环境、时间和活动结构化，提高可预测性、减少焦虑，促进独立完成任务。",
+      "detail": "TEACCH（孤独症及相关沟通障碍儿童的治疗与教育）1970 年代由 Schopler 等人在北卡罗来纳大学创立。其核心假设：孤独症儿童依赖视觉信息、难以理解口头指令与环境变化，因此“看得见就更可能理解并做到”。实施包括环境结构化（功能区划分）、可视化日程、工作系统与视觉化活动组织。研究显示其改善独立性、任务完成与家长满意度，但作为综合干预的循证强度被认为仍需更多研究。",
+      "points": [
+        "从左到右的工作系统让孩子独立完成任务",
+        "日程表按能力分层：实物、图片或文字",
+        "完成盒、流程卡等视觉提示要具体化",
+        "结构化不等于僵化，能力提升后逐步退出"
+      ],
+      "audience": "各年龄段，尤适环境适应困难者",
+      "source_url": "https://teacch.com/",
+      "source_title": "TEACCH Autism Program, UNC",
+      "source_locator": "北卡罗来纳大学 TEACCH 项目官网",
+      "review_status": "draft"
+    },
+    {
+      "id": "scerts",
+      "label": "SCERTS 模式",
+      "type": "综合干预模式",
+      "summary": "以社会沟通、情绪调节与事务性支持为三大支柱的综合干预框架，强调在真实活动中由自然沟通伙伴实施。",
+      "detail": "SCERTS（Social Communication, Emotional Regulation, Transactional Support）由 Prizant 等（2006）提出，不是一套固定课程，而是一个评估与干预框架。社会沟通强调自发的功能性沟通；情绪调节帮助儿童在压力中保持参与；事务性支持指成人调整环境与互动方式（视觉支持、结构化、沟通风格）。特点是重视儿童主动性与情绪状态，被 NDBI 综述列为代表性模式之一。",
+      "points": [
+        "先保证儿童处于可参与的情绪状态",
+        "在真实活动中练沟通，不脱离情境",
+        "成人改变支持方式，而不是只要求孩子改变",
+        "目标由团队和家长共同确定"
+      ],
+      "audience": "学龄前至学龄期",
+      "source_url": "https://scerts.com/",
+      "source_title": "Prizant et al. (2006)《The SCERTS Model》",
+      "source_locator": "SCERTS 官方资料站",
+      "review_status": "draft"
+    },
+    {
+      "id": "jasper",
+      "label": "JASPER 共同注意与象征游戏",
+      "type": "综合干预模式",
+      "summary": "针对共同注意、象征性游戏与参与调节的自然发展干预，由家长或治疗师在游戏中实施。",
+      "detail": "JASPER（Joint Attention, Symbolic Play, Engagement and Regulation）由 Kasari 团队发展，聚焦孤独症儿童的核心困难：共同注意（与人分享注意）与象征性游戏（假想游戏）。在游戏情境中通过示范、提示和自然强化提升共同注意与游戏水平，进而带动语言发展。研究显示其对幼儿语言与社交沟通有良好效果，家长执行版本同样有效。",
+      "points": [
+        "从孩子已有的游戏水平进入，逐步扩展",
+        "把共同注意的机会织进游戏回合",
+        "情绪调节优先：激动时先安抚再教学",
+        "每天多次短片段优于一次长课"
+      ],
+      "audience": "2–6 岁，语言发展早期",
+      "source_url": "https://www.kasarilab.org/",
+      "source_title": "Kasari 团队系列研究；《孤独症儿童康复指导：自然发展行为干预模式》第 2 章",
+      "source_locator": "UCLA Kasari Lab",
+      "review_status": "draft"
+    },
+    {
+      "id": "pecs",
+      "label": "图片交换沟通系统（PECS）",
+      "type": "沟通与语言",
+      "summary": "教无口语儿童用图片交换物品来发起沟通，按六个阶段从单图交换进阶到组句与回应问题。",
+      "detail": "图片交换沟通系统（Picture Exchange Communication System, PECS）由 Frost 与 Bondy 于 1985 年创立，基于 ABA 原则。核心是让儿童理解“沟通必须指向他人”：把目标物品的图片交给沟通伙伴换取实物。六个阶段依次为：实物交换、距离与坚持、图片辨别、组句（“我要……”）、回答问题、自发性沟通。研究显示其对发起沟通与口语发展有益，特别适合作为早期沟通起点；长期泛化证据仍需积累。",
+      "points": [
+        "从孩子最想要的物品开始教",
+        "两名成人配合：沟通伙伴加辅助者",
+        "辨别训练先易后难、及时纠错",
+        "沟通伙伴始终伴随读句，营造语言环境"
+      ],
+      "audience": "无口语或口语发展早期，各年龄段",
+      "source_url": "https://pecsusa.com/",
+      "source_title": "Frost & Bondy (2002)《PECS 训练手册》",
+      "source_locator": "Pyramid Educational Consultants",
+      "review_status": "draft"
+    },
+    {
+      "id": "aac",
+      "label": "辅助与替代沟通（AAC）",
+      "type": "沟通与语言",
+      "summary": "用图片、符号、沟通板或语音输出设备补偿或替代口语，是所有沟通困难儿童的兜底性支持策略。",
+      "detail": "辅助与替代沟通（Augmentative and Alternative Communication, AAC）涵盖从低技术（实物、图片、沟通本）到高技术（语音输出设备、平板应用）的沟通支持，NCAEP 2020 将其列为循证实践。关键理念：AAC 不会阻碍口语发展，反而提供可理解的沟通成功经验；早期引入对减少挫败与问题行为有益。选择系统时需评估运动、视觉、认知能力，并保证所有环境中的成人一致使用。",
+      "points": [
+        "先给沟通体验，再谈口语",
+        "词汇按动机排序：孩子常要的先放",
+        "成人示范（modeling）比测验更重要",
+        "家庭和学校使用同一套系统"
+      ],
+      "audience": "口语有限或无口语，各年龄段",
+      "source_url": "https://afirm.fpg.unc.edu/augmentative-alternative-communication",
+      "source_title": "NCAEP 2020 报告 AAC 条目",
+      "source_locator": "AFIRM 循证实践模块：AAC",
+      "review_status": "draft"
+    },
+    {
+      "id": "fct",
+      "label": "功能性沟通训练（FCT）",
+      "type": "沟通与语言",
+      "summary": "找出问题行为的功能，教孩子用等效的沟通行为（图卡、手势、语言）替代，获得同样的满足。",
+      "detail": "功能性沟通训练（Functional Communication Training, FCT）由 Carr 与 Durand（1985）提出，是行为干预中处理问题行为的经典路径：先做功能性行为评估确定行为目的（获取注意、实物、逃避任务或感官满足），再教一个付出更小、同样有效且社会可接受的沟通反应替代它。FCT 常与消退结合——旧行为不再得到强化，新沟通行为立即得到强化。多项研究证实其可显著减少严重问题行为。",
+      "points": [
+        "先评估功能再训练，不能跳过行为评估",
+        "替代行为要比问题行为更省力",
+        "新旧行为待遇天差地别：新行为立即满足",
+        "所有相关成人保持一致"
+      ],
+      "audience": "有问题行为且有沟通需求的儿童",
+      "source_url": "https://afirm.fpg.unc.edu/functional-communication-training",
+      "source_title": "Carr & Durand (1985) JABA；NCAEP 2020 报告 FCT 条目",
+      "source_locator": "AFIRM 循证实践模块：FCT",
+      "review_status": "draft"
+    },
+    {
+      "id": "emt",
+      "label": "增强式情境教学（EMT）",
+      "type": "沟通与语言",
+      "summary": "在家庭日常互动中，家长用示范、扩充、时间延迟等策略教语言的自然教学法。",
+      "detail": "增强式情境教学（Enhanced Milieu Teaching, EMT）由 Kaiser 团队发展，融合环境教学（跟随儿童注意、示范、时间延迟）与回应性互动（模仿、扩充儿童语言），强调家长在喂饭、游戏、散步等日常中实施。作为 NDBI 成员之一，研究支持其对语言迟缓与孤独症儿童表达性语言的效果；家长培训版本（“让家长成为沟通教师”）与亲子互动质量同步改善。",
+      "points": [
+        "跟随孩子的注意点说话，不强行换话题",
+        "孩子开口后立即扩充成完整句",
+        "时间延迟：把期待写进停顿里",
+        "每天固定情境反复做"
+      ],
+      "audience": "语言发展早期（约 1–5 岁）",
+      "source_url": "https://vkc.vumc.org/vkc/triad/milieu",
+      "source_title": "Kaiser 团队系列研究",
+      "source_locator": "Vanderbilt TRIAD Milieu Teaching 资料",
+      "review_status": "draft"
+    },
+    {
+      "id": "social-stories",
+      "label": "社交故事",
+      "type": "社交与互动",
+      "summary": "用第一人称、描述性的短故事向儿童解释特定社交情境的规则与期待，减少不确定感。",
+      "detail": "社交故事（Social Stories）由 Carol Gray 于 1991 年创立，以十条定义性标准保证故事是描述性、积极且准确的：解释“发生了什么、别人为什么这么做、我可以怎么做”，不写成命令清单。常用于入学、活动变化、社交情境的预演，常与角色扮演和视觉提示配合。NCAEP 2020 将社会叙事列为循证实践。",
+      "points": [
+        "描述多于要求，正面语句为主",
+        "从孩子的视角写",
+        "配上照片或图画更易理解",
+        "情境变化前提前预习"
+      ],
+      "audience": "各年龄段，有一定语言理解力",
+      "source_url": "https://carolgraysocialstories.com/",
+      "source_title": "Carol Gray 社交故事官网",
+      "source_locator": "carolgraysocialstories.com",
+      "review_status": "draft"
+    },
+    {
+      "id": "sst",
+      "label": "社交技能训练（SST）",
+      "type": "社交与互动",
+      "summary": "用直接教学的方式（讲解、示范、角色扮演、反馈）教打招呼、轮流、协商等具体社交技能。",
+      "detail": "社交技能训练（Social Skills Training, SST）把社交能力当作可教的技能：教师讲解规则、示范正确做法、安排练习并给予反馈与强化。常以小组形式进行，主题包括发起互动、维持对话、识别情绪、解决冲突。NCAEP 2020 将 SST 列为循证实践，对学龄儿童与青少年的社交技能有中等效应；泛化到真实同伴交往仍需环境配合。",
+      "points": [
+        "教具体行为，不是抽象地说“要友好”",
+        "示范、角色扮演、真实情境三步走",
+        "小组同伴配合练习",
+        "与家庭、课间情境衔接"
+      ],
+      "audience": "学龄期与青少年",
+      "source_url": "https://afirm.fpg.unc.edu/social-skills-training",
+      "source_title": "NCAEP 2020 报告 SST 条目",
+      "source_locator": "AFIRM 循证实践模块：SST",
+      "review_status": "draft"
+    },
+    {
+      "id": "pbii",
+      "label": "同伴介入教学（PBII）",
+      "type": "社交与互动",
+      "summary": "训练普通发展同伴主动发起并维持与孤独症儿童的互动，在自然同伴群体中促进社交。",
+      "detail": "同伴介导教学与干预（Peer-Based Instruction & Intervention, PBII）培训同伴示范、发起、回应与强化社交行为，成人从旁支持。其优势在于同伴是自然的强化源，社交行为在真实群体中发生。NCAEP 2020 将其列为循证实践，对社交互动与游戏参与有稳定效果，是融合教育环境的重要策略。",
+      "points": [
+        "选择热心、有耐心、行为稳定的同伴",
+        "先培训同伴的具体技能",
+        "成人渐退，让孩子主导互动",
+        "设计合作任务增加接触机会"
+      ],
+      "audience": "学前期至学龄期，融合环境",
+      "source_url": "https://afirm.fpg.unc.edu/peer-based-instruction-and-intervention",
+      "source_title": "NCAEP 2020 报告 PBII 条目",
+      "source_locator": "AFIRM 循证实践模块：PBII",
+      "review_status": "draft"
+    },
+    {
+      "id": "dir-floortime",
+      "label": "DIR/Floortime 地板时光",
+      "type": "社交与互动",
+      "summary": "以关系为本的发展性干预，成人跟随孩子的兴趣在地板上互动，逐级推进六个功能发展里程碑。",
+      "detail": "DIR/Floortime（发展、个别差异、关系本位模式）由 Greenspan 与 Wieder 发展。DIR 是评估框架（功能发展水平、个体差异、关系），Floortime 是互动技术：成人加入孩子正在做的事，在其主导的游戏中逐步加入挑战，推动六个功能里程碑（自我调节与兴趣、亲密、双向沟通、复杂沟通、情绪观念、逻辑思维）。亲子关系与参与度改善获得较多支持，但作为孤独症循证治疗的科学证据仍有限。",
+      "points": [
+        "跟随孩子的兴趣与情绪状态",
+        "每次互动都开合完整的沟通圈",
+        "挑战要刚好高出当前水平一点",
+        "每天多次、每次 20 分钟以上"
+      ],
+      "audience": "学龄前为主",
+      "source_url": "https://www.icdl.com/",
+      "source_title": "Greenspan & Wieder (2006)；Karst & Van Hecke (2012) 循证综述",
+      "source_locator": "ICDL（Interdisciplinary Council on Development and Learning）",
+      "review_status": "draft"
+    },
+    {
+      "id": "video-modeling",
+      "label": "视频示范",
+      "type": "社交与互动",
+      "summary": "让孩子反复观看自己或他人正确执行目标技能的视频，再在真实情境中练习。",
+      "detail": "视频示范（Video Modeling, VM）利用孤独症儿童对屏幕信息的偏好：拍摄目标行为（社交、自理、游戏）的示范视频，儿童观看后模仿。可以是他人示范、自我示范（看自己成功执行的录像）或视角示范。NCAEP 2020 将其列为循证实践，对多种技能有效，配合练习与强化效果更佳。",
+      "points": [
+        "示范清晰、步骤简短",
+        "在孩子注意力好的时候看",
+        "看完立即提供练习机会",
+        "自我示范对建立自信帮助大"
+      ],
+      "audience": "各年龄段，视觉学习偏好者",
+      "source_url": "https://afirm.fpg.unc.edu/video-modeling",
+      "source_title": "NCAEP 2020 报告 VM 条目",
+      "source_locator": "AFIRM 循证实践模块：VM",
+      "review_status": "draft"
+    },
+    {
+      "id": "visual-supports",
+      "label": "视觉支持",
+      "type": "教学策略",
+      "summary": "用图片、符号、日程表、规则卡等视觉材料传递信息，补偿语言理解的困难，是应用最广的循证支持。",
+      "detail": "视觉支持（Visual Supports）涵盖视觉日程、选择板、规则卡、流程图、情绪卡等。因为视觉信息稳定、可反复查看，比转瞬即逝的口语更适合孤独症学习者。NCAEP 2020 将其列为循证实践，也是 TEACCH 结构化教学的核心组成。实施要点在于按儿童理解水平选择实物、图片或文字，并保证一致性。",
+      "points": [
+        "按理解水平选实物、图片或文字",
+        "日程表要孩子自己操作、划掉完成项",
+        "规则写“要做什么”，不写“不要”",
+        "信息更新时同步更换视觉材料"
+      ],
+      "audience": "全年龄、全能力水平",
+      "source_url": "https://afirm.fpg.unc.edu/visual-supports",
+      "source_title": "NCAEP 2020 报告 VS 条目",
+      "source_locator": "AFIRM 循证实践模块：VS",
+      "review_status": "draft"
+    },
+    {
+      "id": "task-analysis",
+      "label": "任务分析",
+      "type": "教学策略",
+      "summary": "把复杂技能按顺序拆成可教的小步骤，逐个教、逐个记录，是回合式教学与生活自理教学的底层技术。",
+      "detail": "任务分析（Task Analysis, TA）把“洗手”“穿鞋”“做加法”等复杂任务分解为顺序步骤，用链式教学（正向链、逆向链、全任务呈现）逐步教授，常与视觉支持、提示与强化配合。NCAEP 2020 将其列为循证实践，是自理、职业技能与学业教学的基础方法。",
+      "points": [
+        "按孩子现有水平定步骤粗细",
+        "逆向链适合自理任务（先教最后一步）",
+        "每步用视觉加口语双重提示",
+        "掌握一步再进下一步，用数据记录"
+      ],
+      "audience": "各年龄段",
+      "source_url": "https://afirm.fpg.unc.edu/task-analysis",
+      "source_title": "NCAEP 2020 报告 TA 条目",
+      "source_locator": "AFIRM 循证实践模块：TA",
+      "review_status": "draft"
+    },
+    {
+      "id": "time-delay",
+      "label": "时间延迟",
+      "type": "教学策略",
+      "summary": "在指令与提示之间加入几秒等待，给孩子自主反应的机会，然后按需逐步加入提示。",
+      "detail": "时间延迟（Time Delay, TD）是一种提示消退技术：教学初期指令后立即提示（0 秒延迟），随着孩子进步逐步延长等待时间（如 2 秒、5 秒），让独立反应先于提示出现。分为恒定延迟与渐进延迟。NCAEP 2020 将其列为循证实践，常与回合式教学或自然教学配合，用于减少提示依赖。",
+      "points": [
+        "延迟从 0 秒起步，稳定后逐秒增加",
+        "等待期间不重复指令",
+        "孩子出错时回到更短的延迟",
+        "配合数据判断何时延长时间"
+      ],
+      "audience": "各年龄段",
+      "source_url": "https://afirm.fpg.unc.edu/time-delay",
+      "source_title": "NCAEP 2020 报告 TD 条目",
+      "source_locator": "AFIRM 循证实践模块：TD",
+      "review_status": "draft"
+    },
+    {
+      "id": "reinforcement-prompting",
+      "label": "强化与提示",
+      "type": "教学策略",
+      "summary": "行为的两个基本引擎：用有意义的后果增加好行为，用分级提示帮助新技能出现，再逐步退出。",
+      "detail": "强化（Reinforcement）与提示（Prompting）是 ABA 的基石技术，NCAEP 2020 均列为循证实践。强化要求找到对孩子真正有意义的奖励（实物、活动、社会性），并注意即时与一致；提示从高到低（肢体—示范—口语—视觉—自然线索），配合时间延迟与差别强化逐步撤出，避免提示依赖。几乎所有循证方法都建立在这两项技术之上。",
+      "points": [
+        "先做偏好评估，找到真正的强化物",
+        "新技能密集强化，熟练后转为自然强化",
+        "提示从能确保成功的最轻提示开始",
+        "有计划地退提示，避免依赖"
+      ],
+      "audience": "全年龄段，基础技术",
+      "source_url": "https://afirm.fpg.unc.edu/reinforcement",
+      "source_title": "NCAEP 2020 报告 Reinforcement / Prompting 条目",
+      "source_locator": "AFIRM 循证实践模块",
+      "review_status": "draft"
+    },
+    {
+      "id": "asi",
+      "label": "艾尔斯感觉统合（ASI）",
+      "type": "教学策略",
+      "summary": "通过专门设计的身体活动改善感觉加工，帮助儿童更好地参与日常活动与学习。",
+      "detail": "艾尔斯感觉统合（Ayres Sensory Integration, ASI）由职能治疗师 Ayres 创立，认为部分孤独症儿童存在感觉统合失调（对触觉、前庭、本体感觉的加工异常），影响参与与学习。治疗师在特设环境中提供适度的感觉挑战（秋千、触觉游戏、障碍活动），改善感觉调节与动作规划。NCAEP 2020 将 ASI 列为循证实践（有特定实施保真度要求），需由持证职能治疗师实施。",
+      "points": [
+        "必须由受过 ASI 培训的职能治疗师实施",
+        "目标是改善参与，不只是“玩感统器材”",
+        "活动提供“恰到好处”的感觉挑战",
+        "与课堂和家庭活动衔接"
+      ],
+      "audience": "各年龄段，存在感觉加工困难者",
+      "source_url": "https://www.cl-asi.org/",
+      "source_title": "Ayres (1972)；NCAEP 2020 报告 ASI 条目",
+      "source_locator": "Collaborative for Leadership in Ayres Sensory Integration",
+      "review_status": "draft"
+    },
+    {
+      "id": "self-management",
+      "label": "自我管理",
+      "type": "教学策略",
+      "summary": "教孩子观察、记录并评价自己的目标行为，培养独立性，减少对外部监督的依赖。",
+      "detail": "自我管理（Self-Management, SM）让学习者参与自己的行为改变：识别目标行为、自我观察记录、自我评价与自我强化。NCAEP 2020 将其列为循证实践，对提高任务完成、减少问题行为、促进技能泛化有效，也契合学龄与青少年群体的自主需求。",
+      "points": [
+        "目标行为定义要孩子也听得懂",
+        "用检查单、计时器辅助自我记录",
+        "自评与教师评一致时给予额外强化",
+        "从一个小目标开始逐步扩展"
+      ],
+      "audience": "学龄期与青少年，有一定认知能力",
+      "source_url": "https://afirm.fpg.unc.edu/self-management",
+      "source_title": "NCAEP 2020 报告 SM 条目",
+      "source_locator": "AFIRM 循证实践模块：SM",
+      "review_status": "draft"
+    },
+    {
+      "id": "pii",
+      "label": "家长执行干预",
+      "type": "家长参与",
+      "summary": "由专业人员培训家长在家庭日常中实施干预策略，把有效教学延伸到孩子生活的主要环境。",
+      "detail": "家长执行干预（Parent-Implemented Intervention, PII）培训家长掌握目标技能的教学方法（沟通、游戏、行为管理），并支持其在家实施，NCAEP 2020 将其列为循证实践。元分析显示家长介导的早期干预改善儿童语言、共同注意并减轻孤独症症状（Oono et al., 2013），同时提升家长自我效能、降低压力。培训质量与持续督导是关键。",
+      "points": [
+        "教练式培训：示范、练习、反馈循环",
+        "策略要嵌入家庭已有的日常",
+        "给家长具体、可执行的“作业”",
+        "定期督导，不只发材料"
+      ],
+      "audience": "家庭环境，儿童各年龄段",
+      "source_url": "https://afirm.fpg.unc.edu/parent-implemented-intervention",
+      "source_title": "NCAEP 2020 报告 PII 条目；Oono et al. (2013)",
+      "source_locator": "AFIRM 循证实践模块：PII",
+      "review_status": "draft"
+    },
+    {
+      "id": "who-cst",
+      "label": "WHO 照顾者技能培训（CST）",
+      "type": "家长参与",
+      "summary": "世界卫生组织面向资源有限地区的家庭培训项目，教照顾者在玩耍与日常中促进儿童沟通与参与。",
+      "detail": "照顾者技能培训（Caregiver Skills Training, CST）由 WHO 与非营利组织合作开发，通过 9 次小组课与 3 次家访，教照顾者让儿童参与互动、理解与回应儿童沟通、教新技能、应对问题行为与自我照顾。已在多国实施并显示改善亲子互动与儿童沟通，国内已有翻译与试点，特别适合专业资源不足的地区。",
+      "points": [
+        "小组学习与家庭实践结合",
+        "用游戏和日常作息当课堂",
+        "先关照照顾者的情绪与自我照料",
+        "社区与专业支持持续跟进"
+      ],
+      "audience": "2–9 岁发展迟缓/孤独症儿童的照顾者",
+      "source_url": "https://www.who.int/publications/i/item/9789240048850",
+      "source_title": "世界卫生组织 CST 指南",
+      "source_locator": "WHO Caregiver Skills Training 手册",
+      "review_status": "draft"
+    }
+  ],
+  "edges": [
+    { "source": "aided-language-modeling", "target": "aac", "relation": "沟通示范" },
+    { "source": "aac-core-vocabulary", "target": "aac", "relation": "词汇支持" },
+    { "source": "functional-behavior-assessment", "target": "fct", "relation": "支持规划" },
+    { "source": "naturalistic-intervention", "target": "ndbi", "relation": "理念相关" },
+    { "source": "prompting-support", "target": "reinforcement-prompting", "relation": "提示策略" },
+    { "source": "prompting-support", "target": "time-delay", "relation": "可配合" },
+    { "source": "esdm", "target": "aba", "relation": "基于" },
+    { "source": "prt", "target": "aba", "relation": "基于" },
+    { "source": "dtt", "target": "aba", "relation": "核心技术" },
+    { "source": "ndbi", "target": "aba", "relation": "融合" },
+    { "source": "pecs", "target": "aba", "relation": "基于" },
+    { "source": "fct", "target": "aba", "relation": "基于" },
+    { "source": "self-management", "target": "aba", "relation": "基于" },
+    { "source": "esdm", "target": "ndbi", "relation": "属于" },
+    { "source": "prt", "target": "ndbi", "relation": "属于" },
+    { "source": "jasper", "target": "ndbi", "relation": "属于" },
+    { "source": "emt", "target": "ndbi", "relation": "属于" },
+    { "source": "dtt", "target": "task-analysis", "relation": "常组合" },
+    { "source": "dtt", "target": "reinforcement-prompting", "relation": "基础技术" },
+    { "source": "time-delay", "target": "reinforcement-prompting", "relation": "提示消退" },
+    { "source": "visual-supports", "target": "teacch", "relation": "核心组成" },
+    { "source": "scerts", "target": "visual-supports", "relation": "包含" },
+    { "source": "social-stories", "target": "visual-supports", "relation": "常配合" },
+    { "source": "pecs", "target": "aac", "relation": "属于" },
+    { "source": "fct", "target": "pecs", "relation": "常配合" },
+    { "source": "sst", "target": "video-modeling", "relation": "常用技术" },
+    { "source": "sst", "target": "pbii", "relation": "互补" },
+    { "source": "emt", "target": "pii", "relation": "属于" },
+    { "source": "who-cst", "target": "pii", "relation": "同类项目" },
+    { "source": "esdm", "target": "dir-floortime", "relation": "理念相关" },
+    { "source": "asi", "target": "dir-floortime", "relation": "常被结合" },
+    { "source": "jasper", "target": "pii", "relation": "可家长实施" }
+  ]
+}

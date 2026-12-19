@@ -1,0 +1,223 @@
+/* 知识图谱三栏版式、栏目配色与可展开详情 */
+
+.graph-layout--3col {
+display: grid;
+grid-template-columns: 200px minmax(0, 1fr) 380px;
+gap: 22px;
+align-items: stretch;
+}
+.graph-layout--3col .graph-canvas {
+min-height: 560px;
+height: auto;
+margin-bottom: 0;
+}
+.graph-layout--3col .knowledge-detail {
+margin-bottom: 0;
+max-height: 720px;
+overflow-y: auto;
+padding: 26px;
+}
+
+/* 左栏栏目 */
+.category-nav {
+align-self: start;
+position: sticky;
+top: 20px;
+display: flex;
+flex-direction: column;
+gap: 4px;
+padding: 14px;
+background: #ffffff;
+border: 1px solid var(--line);
+border-radius: var(--radius);
+}
+.category-item {
+display: flex;
+align-items: center;
+gap: 9px;
+width: 100%;
+padding: 10px 12px;
+border: 0;
+border-radius: 10px;
+background: transparent;
+color: var(--ink);
+font: inherit;
+font-size: 14px;
+text-align: left;
+transition: background 0.2s;
+}
+.category-item:hover {
+background: #f3f4f3;
+}
+.category-item.active {
+background: #f3f4f3;
+font-weight: 600;
+}
+.category-count {
+margin-left: auto;
+font-size: 14px;
+color: var(--muted);
+}
+.category-dot {
+width: 9px;
+height: 9px;
+border-radius: 50%;
+background: #8c949a;
+flex-shrink: 0;
+}
+.dot-sage { background: #626b72; }
+.dot-sand { background: #8c949a; }
+.dot-lavender { background: #8c949a; }
+.dot-blue { background: #8c949a; }
+.dot-mint { background: #8c949a; }
+.dot-coral { background: #8c949a; }
+
+/* 节点按栏目着色 */
+.graph-node.node-sage { background: #f3f4f3; border-color: #c1c7cb; color: #626b72; }
+.graph-node.node-sand { background: #f3f4f3; border-color: #c1c7cb; color: #626b72; }
+.graph-node.node-lavender { background: #f3f4f3; border-color: #e6e8e8; color: #626b72; }
+.graph-node.node-blue { background: #f3f4f3; border-color: #e6e8e8; color: #626b72; }
+.graph-node.node-mint { background: #f3f4f3; border-color: #c1c7cb; color: #626b72; }
+.graph-node.node-coral { background: #f3f4f3; border-color: #e6e8e8; color: #626b72; }
+
+/* 详情面板顶部按栏目着色 */
+.knowledge-detail.detail-sage { border-top: 4px solid #626b72; }
+.knowledge-detail.detail-sand { border-top: 4px solid #8c949a; }
+.knowledge-detail.detail-lavender { border-top: 4px solid #8c949a; }
+.knowledge-detail.detail-blue { border-top: 4px solid #8c949a; }
+.knowledge-detail.detail-mint { border-top: 4px solid #8c949a; }
+.knowledge-detail.detail-coral { border-top: 4px solid #8c949a; }
+
+/* 可展开区块 */
+.k-section {
+border-top: 1px solid var(--line);
+padding: 12px 0;
+}
+.k-section summary {
+display: flex;
+align-items: center;
+gap: 8px;
+cursor: pointer;
+font-size: 14px;
+font-weight: 600;
+color: var(--ink);
+list-style: none;
+user-select: none;
+}
+.k-section summary::-webkit-details-marker {
+display: none;
+}
+.k-section summary::before {
+content: "";
+width: 6px;
+height: 6px;
+border-right: 2px solid #626b72;
+border-bottom: 2px solid #626b72;
+transform: rotate(-45deg);
+transition: transform 0.2s;
+}
+.k-section[open] summary::before {
+transform: rotate(45deg);
+}
+.k-section p {
+margin: 10px 0 0;
+font-size: 14px;
+line-height: 1.8;
+color: #42474b;
+}
+.detail-summary {
+color: #42474b;
+}
+.k-points {
+margin: 10px 0 0;
+padding-left: 18px;
+}
+.k-points li {
+font-size: 14px;
+margin-bottom: 7px;
+color: #42474b;
+}
+.source-title {
+font-weight: 600;
+}
+.related-button {
+display: block;
+margin-bottom: 6px;
+}
+
+/* 窄屏：三栏堆叠，栏目变横向胶囊 */
+@media (max-width: 1180px) {
+.graph-layout--3col {
+    grid-template-columns: 1fr;
+}
+.category-nav {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 10px;
+}
+.category-item {
+    width: auto;
+    padding: 8px 12px;
+}
+.category-count {
+    margin-left: 4px;
+}
+.graph-layout--3col .graph-canvas {
+    min-height: 480px;
+}
+.graph-layout--3col .knowledge-detail {
+    max-height: none;
+}
+}
+/* 图谱备课弹窗 */
+.prepare-from-node-button {
+margin-top: 14px;
+}
+.prepare-from-node-list {
+display: grid;
+gap: 8px;
+max-height: 300px;
+overflow: auto;
+}
+.prepare-from-node-option {
+display: flex;
+align-items: center;
+gap: 12px;
+padding: 10px 14px;
+border: 1px solid var(--line);
+border-radius: 10px;
+cursor: pointer;
+}
+.prepare-from-node-option input {
+accent-color: #466454;
+}
+.prepare-from-node-option > div {
+display: grid;
+gap: 3px;
+}
+.prepare-from-node-option strong {
+font-size: 14px;
+font-weight: 500;
+color: #42474b;
+}
+.prepare-from-node-option > div > span {
+font-size: 14px;
+color: #626b72;
+}
+.prepare-from-node-option.selected {
+background: #f3f4f3;
+border-color: #c1c7cb;
+}
+.prepare-from-node-preview {
+margin-top: 16px;
+padding: 14px 16px;
+background: #f3f4f3;
+border-radius: 12px;
+font-size: 14px;
+color: #626b72;
+}
+.prepare-from-node-students {
+margin: 2px 0 4px 52px;
+}

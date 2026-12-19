@@ -1,0 +1,28 @@
+{
+  "id": "reasoning_sequence_v1",
+  "title": "排序与规律任务的信息完整性",
+  "category": "task_design",
+  "target_skills": [
+    "排序",
+    "序列",
+    "规律"
+  ],
+  "prerequisites": [
+    "教师确认排序依据或规律范围，材料能够表达必要信息。"
+  ],
+  "content_md": "## 适用条件\n教师确认排序依据或规律范围，材料能够表达必要信息。\n\n## 教学操作\n排序明确按长度、时间或数量；规律题提供足够重复信息并说明可接受延续。缺信息时补充条件，不强判唯一规律。\n\n## 个别化支持\n按已知水平减少选项，允许用动作排放，不默认学生可读写数字。\n\n## 观察与完成条件\n顺序结果与所需提示分记；一个主要变化用于观察迁移。\n\n## 学生材料联动\n学生材料给完整题目和可操作项；教师材料说明判据及成立的替代答案。\n\n## 常见误用与边界\n不将含歧义或多解题伪装成唯一标准答案。\n\n## 来源与审核\n本项目自编教学设计草稿，不是外部研究结论，未经专业审核。供教师依据学生实际核对，不构成学生已掌握能力、实际观察数据或疗效承诺。",
+  "related_ids": [],
+  "sources": [
+    {
+      "knowledge_id": "reasoning_sequence_v1",
+      "title": "排序与规律任务的信息完整性",
+      "source_title": "本项目自编教学知识草稿",
+      "source_url": null,
+      "source_locator": "agent-service/knowledge/three-domains-v1/reasoning/reasoning_sequence_v1.json#content_md",
+      "source_kind": "project_example",
+      "review_status": "draft"
+    }
+  ],
+  "review_status": "draft",
+  "version": "1.0"
+}

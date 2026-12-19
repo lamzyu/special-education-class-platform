@@ -1,0 +1,10 @@
+{
+  "title": "材料归位备课二（待生成）",
+  "student_ids": ["20000000-0000-4000-8000-000000000002"],
+  "planned_duration_min": 10,
+  "available_materials": [
+    {"id": "41000000-0000-4000-8000-000000000001", "name": "积木", "quantity": null, "asset_id": null},
+    {"id": "41000000-0000-4000-8000-000000000002", "name": "收纳篮", "quantity": null, "asset_id": null}
+  ],
+  "previous_report_ids": []
+}

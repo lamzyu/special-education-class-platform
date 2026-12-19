@@ -1,0 +1,27 @@
+{
+  "id": "communication_functional_choice_v1",
+  "title": "真实情境中的选择与拒绝",
+  "category": "task_design",
+  "target_skills": [
+    "表达选择",
+    "拒绝"
+  ],
+  "prerequisites": [
+    "教师已确认学生要表达的意图和已有回应方式。"
+  ],
+  "content_md": "## 适用条件\n教师已确认学生要表达的意图和已有回应方式。\n\n## 教学操作\n以本课真实活动提供两个可接受选项，告知可以不选；等待后确认所指对象，按学生表达给予自然回应。机会数按课堂条件安排。\n\n## 个别化支持\n沿用口语、手势、动作或既有 AAC；文字标签仅在可访问时使用，否则由教师读出或配合已有实物。未知访问方式不当作已掌握。\n\n## 观察与完成条件\n完成标准写清情境、可辨识表达和常规支持；拒绝是否计入目标须依据确认摘要，不以选教师偏好的物品为正确。\n\n## 学生材料联动\n学生选择表提供明确词项及拒绝选项；教师表区分表达清楚、追加提示、未观察。\n\n## 常见误用与边界\n不得扣留基本需要或制造挫折以迫使表达。\n\n## 来源与审核\n本项目自编教学设计草稿，不是外部研究结论，未经专业审核。供教师依据学生实际核对，不构成学生已掌握能力、实际观察数据或疗效承诺。",
+  "related_ids": [],
+  "sources": [
+    {
+      "knowledge_id": "communication_functional_choice_v1",
+      "title": "真实情境中的选择与拒绝",
+      "source_title": "本项目自编教学知识草稿",
+      "source_url": null,
+      "source_locator": "agent-service/knowledge/three-domains-v1/communication/communication_functional_choice_v1.json#content_md",
+      "source_kind": "project_example",
+      "review_status": "draft"
+    }
+  ],
+  "review_status": "draft",
+  "version": "1.0"
+}

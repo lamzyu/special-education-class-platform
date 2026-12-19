@@ -1,0 +1,53 @@
+{
+  "request_id": "50000000-0000-4000-8000-000000000001",
+  "plan_version": 2,
+  "plan": {
+    "title": "课堂材料归位",
+    "activities": [
+      {
+        "title": "收拾桌面",
+        "tasks": [
+          {
+            "id": "30000000-0000-4000-8000-000000000001",
+            "title": "积木归位",
+            "objective": "把积木放回盒子，并在需要时请求帮助",
+            "practice_format": "task_analysis",
+            "materials": [
+              "积木",
+              "盒子"
+            ],
+            "steps": [
+              {
+                "instruction": "拿起积木",
+                "expected_response": "拿起积木",
+                "completion_criterion": "积木已经拿起来"
+              },
+              {
+                "instruction": "放进盒子",
+                "expected_response": "把积木放进盒子",
+                "completion_criterion": "积木已经在盒子里"
+              }
+            ],
+            "student_targets": [
+              {
+                "accepted_response_modes": [
+                  "action"
+                ],
+                "completion_criterion": "按教案将积木放进盒子",
+                "routine_support_ids": [],
+                "adaptation_note": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "supports": [],
+    "goals": "练习整理材料",
+    "teaching_materials": "积木、盒子",
+    "student_context": "",
+    "teaching_focus": "物品归位",
+    "teaching_approach": "示范后练习"
+  },
+  "available_assets": []
+}

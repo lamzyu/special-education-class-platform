@@ -1,0 +1,28 @@
+{
+  "id": "communication_turn_taking_v1",
+  "title": "共同活动中的轮流与迁移",
+  "category": "task_design",
+  "target_skills": [
+    "轮流",
+    "回应",
+    "发起交流"
+  ],
+  "prerequisites": [
+    "教师确认有共同活动条件，且学生可使用的回应方式已知。"
+  ],
+  "content_md": "## 适用条件\n教师确认有共同活动条件，且学生可使用的回应方式已知。\n\n## 教学操作\n选择本课真实共享活动，示范轮流信号，允许暂停；每轮给学生发起或回应机会，自然延续活动。条件允许时只更换一个交流对象或情境。\n\n## 个别化支持\n以既有沟通方式表达轮到谁、继续、帮助或结束，不要求统一句长。\n\n## 观察与完成条件\n记录实际发起、回应和支持；不把教师代说计为学生主动表达。\n\n## 学生材料联动\n学生轮流提示条与任务一致，教师记录表标明机会和支持。\n\n## 常见误用与边界\n不为体现迁移而编造未提供的人员、材料或外出安排。\n\n## 来源与审核\n本项目自编教学设计草稿，不是外部研究结论，未经专业审核。供教师依据学生实际核对，不构成学生已掌握能力、实际观察数据或疗效承诺。",
+  "related_ids": [],
+  "sources": [
+    {
+      "knowledge_id": "communication_turn_taking_v1",
+      "title": "共同活动中的轮流与迁移",
+      "source_title": "本项目自编教学知识草稿",
+      "source_url": null,
+      "source_locator": "agent-service/knowledge/three-domains-v1/communication/communication_turn_taking_v1.json#content_md",
+      "source_kind": "project_example",
+      "review_status": "draft"
+    }
+  ],
+  "review_status": "draft",
+  "version": "1.0"
+}

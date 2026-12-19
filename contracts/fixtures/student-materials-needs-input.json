@@ -1,0 +1,8 @@
+{
+  "protocol_version": "student_materials.v1",
+  "request_id": "50000000-0000-4000-8000-000000000001",
+  "plan_version": 2,
+  "status": "needs_input",
+  "resources": [],
+  "message": "请在教案中补充学生要选取的物品。"
+}

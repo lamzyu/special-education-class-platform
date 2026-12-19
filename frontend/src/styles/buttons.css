@@ -1,0 +1,201 @@
+/* ============================================================
+    按钮系统 B1：token 层 + Button / IconButton / ButtonGroup 样式
+    色值、尺寸、状态来自《按钮系统整改》提示词第 3/6/7 节，原样使用。
+    想改任何值之前，先回提示词确认——那里都是最终值。
+    ============================================================ */
+
+:root {
+/* —— 主按钮：深松绿，低饱和（HSL 约 172°, 33%, 27%）—— */
+--btn-primary-bg:        #304b63;
+--btn-primary-bg-hover:  #304b63;
+--btn-primary-bg-active: #304b63;
+--btn-primary-ink:       #ffffff;
+
+/* —— 次按钮：白底描边，靠形状而不是颜色区分 —— */
+--btn-secondary-bg:        #ffffff;
+--btn-secondary-bg-hover:  #f3f4f3;
+--btn-secondary-line:      #e6e8e8;
+--btn-secondary-line-hover:#c1c7cb;
+
+/* —— 幽灵按钮：透明，hover 才显形 —— */
+--btn-ghost-bg:        transparent;
+--btn-ghost-bg-hover:  #e6e8e8;
+--btn-ghost-ink:       #304b63;
+
+/* —— 回避型/强调：暖赭，替代红色 —— */
+--btn-quiet-ink:        #626b72;
+--btn-quiet-line:       #8c949a;
+--btn-quiet-bg-hover:   #e6e8e8;
+
+/* —— 文字 —— */
+--btn-ink-1: #25282b;
+--btn-ink-2: #304b63;
+--btn-ink-3: #626b72;
+
+/* —— 状态 —— */
+--btn-disabled-bg:   #e6e8e8;
+--btn-disabled-ink:  #8c949a;
+--btn-focus-ring:    #304b63;
+--btn-bar-bg:        #f3f4f3;
+
+/* —— 圆角三档（提示词 §3：14 / 12 / 10）—— */
+--btn-r-lg: 14px;
+--btn-r-md: 12px;
+--btn-r-sm: 10px;
+}
+
+/* ============ 基础 ============ */
+.btn {
+position: relative;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+border: 1px solid transparent;
+font-family: inherit;
+white-space: nowrap;
+user-select: none;
+text-decoration: none; /* <a> 渲染成 .btn 时去掉浏览器默认下划线 */
+cursor: pointer;
+transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+.btn:active:not(:disabled) {
+transition-duration: 90ms;
+transform: translateY(1px); /* 只用位移，不用缩放（提示词 §7）*/
+}
+.btn:focus-visible {
+outline: none;
+/* 2px 深松绿外描边 + 2px 白内描边，不用浏览器蓝框（提示词 §7）*/
+box-shadow: inset 0 0 0 2px #fff, 0 0 0 2px var(--btn-focus-ring);
+}
+.btn:disabled {
+background: var(--btn-disabled-bg);
+border-color: transparent;
+color: var(--btn-disabled-ink);
+cursor: not-allowed;
+transform: none;
+}
+.btn.is-loading {
+pointer-events: none; /* loading 禁止重复点击，但保持层级配色（提示词 §7）*/
+cursor: not-allowed;
+}
+
+.icon-btn.is-loading {
+pointer-events: none;
+cursor: not-allowed;
+}
+
+/* ============ 尺寸三档（提示词 §3）============ */
+.btn-sm { height: 38px; padding: 0 14px; font-size: 14px; font-weight: 500; border-radius: var(--btn-r-sm); }
+.btn-md { height: 46px; padding: 0 20px; font-size: 14px; font-weight: 500; border-radius: var(--btn-r-md); }
+.btn-lg { height: 56px; padding: 0 24px; font-size: 14px; font-weight: 600; border-radius: var(--btn-r-lg); }
+/* sm 视觉高 38，命中区用伪元素补到 44（提示词 §3：命中区 ≥ 44×44）*/
+.btn-sm::before { content: ""; position: absolute; inset: -3px 0; }
+.btn .btn-icon { width: 16px; height: 16px; }
+.btn-md .btn-icon { width: 18px; height: 18px; }
+.btn-lg .btn-icon { width: 20px; height: 20px; }
+.btn.is-block { width: 100%; }
+
+/* ============ 层级四档（提示词 §2）============ */
+/* Primary：实底 + 白字。全站每屏最多 1 个。 */
+.btn-primary {
+background: var(--btn-primary-bg);
+border-color: var(--btn-primary-bg);
+color: var(--btn-primary-ink);
+}
+.btn-primary:hover:not(:disabled) {
+background: var(--btn-primary-bg-hover);
+border-color: var(--btn-primary-bg-hover);
+}
+.btn-primary:active:not(:disabled) { background: var(--btn-primary-bg-active); }
+
+/* Secondary：白底 + 1px 描边 + 主文字色 */
+.btn-secondary {
+background: var(--btn-secondary-bg);
+border-color: var(--btn-secondary-line);
+color: var(--btn-ink-1);
+}
+.btn-secondary:hover:not(:disabled) {
+background: var(--btn-secondary-bg-hover);
+border-color: var(--btn-secondary-line-hover);
+}
+
+/* Ghost：透明底，hover 才显形 */
+.btn-ghost { background: var(--btn-ghost-bg); color: var(--btn-ghost-ink); }
+.btn-ghost:hover:not(:disabled) { background: var(--btn-ghost-bg-hover); }
+
+/* Quiet：回避型，暖赭描边 + 暖赭文字（提示词：不许做成灰色小字）*/
+.btn-quiet {
+background: transparent;
+border-color: var(--btn-quiet-line);
+color: var(--btn-quiet-ink);
+}
+.btn-quiet:hover:not(:disabled) { background: var(--btn-quiet-bg-hover); }
+
+/* ============ loading 旋转环（提示词 §7：旋转 900ms linear）============ */
+.btn-spinner {
+width: 14px;
+height: 14px;
+flex-shrink: 0;
+border: 2px solid currentColor;
+border-right-color: transparent;
+border-radius: 50%;
+animation: btn-spin 900ms linear infinite;
+}
+@keyframes btn-spin {
+to { transform: rotate(360deg); }
+}
+
+/* ============ 纯图标按钮（提示词 §3：40×40，平板 48×48）============ */
+.icon-btn {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 40px;
+height: 40px;
+border: 1px solid transparent;
+border-radius: var(--btn-r-md);
+background: transparent;
+color: var(--btn-ghost-ink);
+cursor: pointer;
+transition: background-color 160ms ease, color 160ms ease;
+}
+.icon-btn:hover:not(:disabled) { background: var(--btn-ghost-bg-hover); }
+.icon-btn:active:not(:disabled) { transition-duration: 90ms; transform: translateY(1px); }
+.icon-btn:disabled {
+background: var(--btn-disabled-bg);
+color: var(--btn-disabled-ink);
+cursor: not-allowed;
+transform: none;
+}
+.icon-btn:focus-visible {
+outline: none;
+box-shadow: inset 0 0 0 2px #fff, 0 0 0 2px var(--btn-focus-ring);
+}
+.icon-btn-lg { width: 48px; height: 48px; }
+
+/* ============ 按钮组（提示词 §3：同组 ≥ 8px；组间 ≥ 16px 由页面布局控制）============ */
+.btn-group {
+display: inline-flex;
+align-items: center;
+flex-wrap: wrap;
+gap: 8px;
+}
+
+/* ============ 降噪（提示词 §7：reduced-motion / 平台降噪模式，关闭位移与旋转）============ */
+@media (prefers-reduced-motion: reduce) {
+.btn, .icon-btn { transition: none; }
+.btn:active:not(:disabled), .icon-btn:active:not(:disabled) { transform: none; }
+.btn-arrow:hover:not(:disabled) .btn-icon,
+.btn-arrow:active:not(:disabled) .btn-icon { transform: none; }
+.btn-spinner { animation: none; }
+}
+
+/* 平台降噪模式开关（low-stimulus.css 只禁 animation/transition，
+    transform 位移在按钮层补齐归零；旋转环靠上方全局 animation:none 已覆盖）*/
+html[data-low-stimulus] .btn,
+html[data-low-stimulus] .icon-btn { transition: none; }
+html[data-low-stimulus] .btn:active:not(:disabled),
+html[data-low-stimulus] .icon-btn:active:not(:disabled) { transform: none; }
+html[data-low-stimulus] .btn-arrow:hover:not(:disabled) .btn-icon,
+html[data-low-stimulus] .btn-arrow:active:not(:disabled) .btn-icon { transform: none; }
